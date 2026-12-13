@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr"> <!-- Default language, will be updated by JS -->
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +8,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icon-css@1.0/css/flag-icon.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -27,34 +27,45 @@
         <aside class="lg:w-1/3 lg:sticky lg:top-8 self-start mb-8 lg:mb-0">
             <div class="p-8 bg-white rounded-2xl shadow-lg">
                 <div class="text-center flex items-center justify-center flex-col">
-                    <div class="p-1.5 rounded-full bg-gradient-to-r from-black to-sky-600 mb-4">
-                        <img class="circle-img" src="https://media.licdn.com/dms/image/v2/D4E03AQEMbD6beJMYmg/profile-displayphoto-scale_200_200/B4EZjNH67HGwAc-/0/1755788063833?e=1759968000&v=beta&t=JciC9PW3oE-dw42Ao2W8yHohUNhYnwppNlhc_UT0lYk" alt="Profile picture">
+                    <div class="p-1.5 rounded-full bg-gradient-to-r from-slate-900 to-emerald-600 mb-4">
+                        <img
+                            id="profileAvatar"
+                            class="circle-img"
+                            src="https://github.com/Gwagwa94.png"
+                            alt="Grégoire Baumann"
+                            onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+                        >
+                        <div id="avatarFallback" class="avatar-fallback" style="display:none;">GB</div>
                     </div>
                     <h1 class="text-3xl font-bold text-slate-800" id="sidebarName"></h1>
-                    <h2 class="text-xl font-medium text-sky-600 mt-1" id="sidebarTitle"></h2>
+                    <h2 class="text-lg font-semibold text-emerald-700 mt-1" id="sidebarTitle"></h2>
                 </div>
 
                 <div class="mt-8 border-t border-slate-200 pt-6">
-                    <ul class="space-y-3">
+                    <ul class="space-y-3 text-sm">
                         <li class="flex items-center space-x-3">
-                            <span class="text-sky-600 text-lg">📧</span>
-                            <a href="mailto:gregoirebaumann94@gmail.com" class="hover:text-sky-600" id="sidebarEmail"></a>
+                            <span class="text-emerald-700 font-semibold w-8 shrink-0 text-center">@</span>
+                            <a href="mailto:gregoirebaumann94@gmail.com" class="hover:text-emerald-700 break-all" id="sidebarEmail"></a>
                         </li>
                         <li class="flex items-center space-x-3">
-                            <span class="text-sky-600 text-lg">📞</span>
-                            <span id="sidebarPhoneFr"></span>
+                            <span class="text-emerald-700 font-semibold w-8 shrink-0 text-center">Tél</span>
+                            <a href="tel:+33614476627" class="hover:text-emerald-700" id="sidebarPhoneFr"></a>
                         </li>
                         <li class="flex items-center space-x-3">
-                            <span class="text-sky-600 text-lg">📍</span>
+                            <span class="text-emerald-700 font-semibold w-8 shrink-0 text-center">Loc</span>
                             <span id="sidebarLocation"></span>
                         </li>
                         <li class="flex items-center space-x-3">
-                            <span class="text-sky-600 text-lg">🔗</span>
-                            <a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" class="hover:text-sky-600" id="sidebarLinkedin"></a>
+                            <span class="text-emerald-700 font-semibold w-8 shrink-0 text-center">in</span>
+                            <a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700" id="sidebarLinkedin"></a>
                         </li>
                         <li class="flex items-center space-x-3">
-                            <span class="text-sky-600 text-lg">📄</span>
-                            <a href="cv_unified.html" target="_blank" class="hover:text-sky-600" id="sidebarOnlineCV"></a>
+                            <span class="text-emerald-700 font-semibold w-8 shrink-0 text-center">Web</span>
+                            <a href="https://gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700" id="sidebarPortfolio"></a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="text-emerald-700 font-semibold w-8 shrink-0 text-center">ID</span>
+                            <span id="sidebarDrivingLicense"></span>
                         </li>
                     </ul>
                 </div>
@@ -66,10 +77,10 @@
                         <li><a href="#education" class="nav-link" data-section-id="education" id="navEducation"></a></li>
                         <li><a href="#skills" class="nav-link" data-section-id="skills" id="navSkills"></a></li>
                         <li><a href="#hobbies" class="nav-link" data-section-id="hobbies" id="navHobbies"></a></li>
-                        <li class="font-semibold p-3 rounded-lg" id="navOnePageTitle"></li>
-                        <li><a href="cv_unified.html?lang=fr" class="block font-semibold p-3 rounded-lg hover:bg-sky-100"><span class="flag-icon flag-icon-fr"></span>&nbsp <span id="langButtonFr"></span></a></li>
-                        <li><a href="cv_unified.html?lang=en" class="block font-semibold p-3 rounded-lg hover:bg-sky-100"><span class="flag-icon flag-icon-gb"></span>&nbsp <span id="langButtonEn"></span></a></li>
-                        <li><a href="cv_unified.html?lang=es" class="block font-semibold p-3 rounded-lg hover:bg-sky-100"><span class="flag-icon flag-icon-es"></span>&nbsp <span id="langButtonEs"></span></a></li>
+                        <li class="font-semibold px-3 pt-4 pb-1 text-slate-600 text-sm" id="navOnePageTitle"></li>
+                        <li><a href="cv_unified.html?lang=fr" class="block font-semibold px-3 py-2 rounded-lg hover:bg-emerald-50 text-sm"><span class="flag-icon flag-icon-fr"></span>&nbsp; <span id="langButtonFr"></span></a></li>
+                        <li><a href="cv_unified.html?lang=en" class="block font-semibold px-3 py-2 rounded-lg hover:bg-emerald-50 text-sm"><span class="flag-icon flag-icon-gb"></span>&nbsp; <span id="langButtonEn"></span></a></li>
+                        <li><a href="cv_unified.html?lang=es" class="block font-semibold px-3 py-2 rounded-lg hover:bg-emerald-50 text-sm"><span class="flag-icon flag-icon-es"></span>&nbsp; <span id="langButtonEs"></span></a></li>
                     </ul>
                 </nav>
             </div>
@@ -82,29 +93,24 @@
                 <!-- About Section -->
                 <section id="about" class="content-section active">
                     <h3 class="section-title" id="aboutTitle"></h3>
-                    <p class="text-lg leading-relaxed" id="aboutText"></p>
+                    <p class="text-lg leading-relaxed text-slate-700" id="aboutText"></p>
                 </section>
 
                 <!-- Experience Section -->
                 <section id="experience" class="content-section">
                     <h3 class="section-title" id="experienceTitle"></h3>
-                    <div class="relative border-l-2 border-slate-200 ml-4" id="experienceContent">
-                        <!-- Experience items will be dynamically loaded here -->
-                    </div>
+                    <div class="relative border-l-2 border-slate-200 ml-4 space-y-8" id="experienceContent"></div>
                 </section>
 
                 <!-- Education Section -->
                 <section id="education" class="content-section">
                     <h3 class="section-title" id="educationTitle"></h3>
-                    <div class="relative border-l-2 border-slate-200 ml-4" id="educationContent">
-                        <!-- Education items will be dynamically loaded here -->
-                    </div>
+                    <div class="relative border-l-2 border-slate-200 ml-4 space-y-8" id="educationContent"></div>
                 </section>
 
                 <!-- Skills Section -->
                 <section id="skills" class="content-section">
                     <h3 class="section-title" id="skillsMainTitle"></h3>
-                    <p class="mb-8 text-slate-600" id="skillsIntroText"></p>
 
                     <div class="grid md:grid-cols-2 gap-12">
                         <div>
@@ -120,33 +126,10 @@
                             <h4 class="text-xl font-bold text-slate-800 mt-8 mb-4" id="conceptsMethodsTitle"></h4>
                             <div class="flex flex-wrap gap-2" id="conceptsMethodsSkills"></div>
                         </div>
+
                         <div>
                             <h4 class="text-xl font-bold text-slate-800 mb-4" id="languagesMainTitle"></h4>
-                            <div class="space-y-6">
-                                <div>
-                                    <p class="font-semibold" id="langFrTitle"></p>
-                                    <p class="text-slate-600" id="langFrLevel"></p>
-                                </div>
-                                <div>
-                                    <p class="font-semibold" id="langEnTitle"></p>
-                                    <p class="text-slate-600" id="langEnLevel"></p>
-                                    <div class="chart-container mt-4">
-                                        <canvas id="toeicChart"></canvas>
-                                    </div>
-                                </div>
-                                <div>
-                                    <p class="font-semibold" id="langEsTitle"></p>
-                                    <p class="text-slate-600" id="langEsLevel"></p>
-                                </div>
-                                <div>
-                                    <p class="font-semibold" id="langItTitle"></p>
-                                    <p class="text-slate-600" id="langItLevel"></p>
-                                </div>
-                                <div>
-                                    <p class="font-semibold" id="langDeTitle"></p>
-                                    <p class="text-slate-600" id="langDeLevel"></p>
-                                </div>
-                            </div>
+                            <div class="space-y-5" id="languagesContainer"></div>
                         </div>
                     </div>
                 </section>
@@ -154,9 +137,7 @@
                 <!-- Hobbies Section -->
                 <section id="hobbies" class="content-section">
                     <h3 class="section-title" id="hobbiesMainTitle"></h3>
-                    <ul class="list-disc list-inside space-y-2 text-slate-600" id="hobbiesContent">
-                        <!-- Hobbies items will be dynamically loaded here -->
-                    </ul>
+                    <ul class="list-disc list-inside space-y-3 text-slate-700" id="hobbiesContent"></ul>
                 </section>
             </div>
         </main>
@@ -164,29 +145,29 @@
 </div>
 
 <script>
-    // Function to render content based on language
+    let currentRenderedLang = 'fr';
+
     function renderContent(lang) {
-        const currentLang = window.translations[lang];
+        const currentLang = window.translations && window.translations[lang];
         if (!currentLang) {
             console.error("Language not found:", lang);
             return;
         }
-
-        // Update HTML lang attribute
+        currentRenderedLang = lang;
         document.documentElement.lang = lang;
         document.getElementById('pageTitle').textContent = `CV Grégoire Baumann - ${lang.toUpperCase()}`;
 
-        // --- Left Sidebar ---
+        // Sidebar
         document.getElementById('sidebarName').textContent = currentLang.header.name;
         document.getElementById('sidebarTitle').textContent = currentLang.header.title;
-        document.getElementById('sidebarEmail').textContent = currentLang.contact.email.replace('Email: ', '');
+        document.getElementById('sidebarEmail').textContent = currentLang.contact.email;
         document.getElementById('sidebarPhoneFr').textContent = currentLang.contact.phoneFr;
         document.getElementById('sidebarLocation').textContent = currentLang.contact.location;
-        document.getElementById('sidebarLinkedin').textContent = currentLang.contact.linkedin.replace('LinkedIn: ', '');
-        document.getElementById('sidebarOnlineCV').textContent = currentLang.contact.onlineCV.replace('CV en ligne: ', '');
+        document.getElementById('sidebarLinkedin').textContent = currentLang.contact.linkedin;
+        document.getElementById('sidebarPortfolio').textContent = currentLang.contact.portfolio;
+        document.getElementById('sidebarDrivingLicense').textContent = currentLang.contact.drivingLicense;
 
-
-        // Navigation links
+        // Navigation
         document.getElementById('navAbout').textContent = currentLang.nav.about;
         document.getElementById('navExperience').textContent = currentLang.nav.experience;
         document.getElementById('navEducation').textContent = currentLang.nav.education;
@@ -197,54 +178,84 @@
         document.getElementById('langButtonEn').textContent = "English";
         document.getElementById('langButtonEs').textContent = "Español";
 
-        // --- Main Content ---
-
-        // About Section
+        // About
         document.getElementById('aboutTitle').textContent = currentLang.about.title;
         document.getElementById('aboutText').textContent = currentLang.about.text;
 
-        // Experience Section
+        // Experience
         document.getElementById('experienceTitle').textContent = currentLang.experience.title;
         const experienceContent = document.getElementById('experienceContent');
-        experienceContent.innerHTML = ''; // Clear previous content
+        experienceContent.innerHTML = '';
         currentLang.experience.items.forEach(item => {
             const div = document.createElement('div');
             div.className = 'relative pl-8 timeline-item';
-            div.innerHTML = `
-                <h4 class="text-xl font-bold text-slate-800">${item.role}</h4>
-                <p class="font-semibold text-slate-600">${item.company}</p>
-                <p class="text-sm text-slate-500">${item.period}</p>
-                <ul class="list-disc list-inside mt-4 space-y-2 text-slate-600">
-                    ${item.description.map(desc => `<li>${desc}</li>`).join('')}
-                </ul>
-            `;
+
+            const roleEl = document.createElement('h4');
+            roleEl.className = 'text-xl font-bold text-slate-800';
+            roleEl.textContent = item.role;
+
+            const companyEl = document.createElement('p');
+            companyEl.className = 'font-semibold text-emerald-700';
+            companyEl.textContent = item.company;
+
+            const periodEl = document.createElement('p');
+            periodEl.className = 'text-xs font-medium uppercase tracking-wider text-slate-500 mt-0.5';
+            periodEl.textContent = item.period;
+
+            const ul = document.createElement('ul');
+            ul.className = 'list-disc list-inside mt-3 space-y-1.5 text-slate-600';
+            item.description.forEach(desc => {
+                const li = document.createElement('li');
+                li.textContent = desc;
+                ul.appendChild(li);
+            });
+
+            div.appendChild(roleEl);
+            div.appendChild(companyEl);
+            div.appendChild(periodEl);
+            div.appendChild(ul);
             experienceContent.appendChild(div);
         });
 
-        // Education Section
+        // Education
         document.getElementById('educationTitle').textContent = currentLang.education.title;
         const educationContent = document.getElementById('educationContent');
-        educationContent.innerHTML = ''; // Clear previous content
+        educationContent.innerHTML = '';
         currentLang.education.items.forEach(item => {
             const div = document.createElement('div');
             div.className = 'relative pl-8 timeline-item';
-            div.innerHTML = `
-                <h4 class="text-xl font-bold text-slate-800">${item.degree}</h4>
-                <p class="font-semibold text-slate-600">${item.school}</p>
-                <p class="text-sm text-slate-500">${item.period}</p>
-                <ul class="list-disc list-inside mt-4 space-y-2 text-slate-600">
-                    ${item.details.map(detail => `<li>${detail}</li>`).join('')}
-                </ul>
-            `;
+
+            const degreeEl = document.createElement('h4');
+            degreeEl.className = 'text-xl font-bold text-slate-800';
+            degreeEl.textContent = item.degree;
+
+            const schoolEl = document.createElement('p');
+            schoolEl.className = 'font-semibold text-emerald-700';
+            schoolEl.textContent = item.school;
+
+            const periodEl = document.createElement('p');
+            periodEl.className = 'text-xs font-medium uppercase tracking-wider text-slate-500 mt-0.5';
+            periodEl.textContent = item.period;
+
+            const ul = document.createElement('ul');
+            ul.className = 'list-disc list-inside mt-3 space-y-1.5 text-slate-600';
+            item.details.forEach(detail => {
+                const li = document.createElement('li');
+                li.textContent = detail;
+                ul.appendChild(li);
+            });
+
+            div.appendChild(degreeEl);
+            div.appendChild(schoolEl);
+            div.appendChild(periodEl);
+            div.appendChild(ul);
             educationContent.appendChild(div);
         });
 
-        // Skills Section
+        // Skills
         document.getElementById('skillsMainTitle').textContent = currentLang.skills.title;
-        document.getElementById('skillsIntroText').textContent = ""; // No intro text in translations.js for skills
-
         document.getElementById('progLangTitle').textContent = currentLang.skills.programmingLanguages.title;
-        renderPillSkills('progLangSkills', currentLang.skills.programmingLanguages.items, 'bg-sky-100 text-sky-800');
+        renderPillSkills('progLangSkills', currentLang.skills.programmingLanguages.items, 'bg-emerald-100 text-emerald-900');
 
         document.getElementById('embeddedSystemsTitle').textContent = currentLang.skills.embeddedSystems.title;
         renderPillSkills('embeddedSystemsSkills', currentLang.skills.embeddedSystems.items, 'bg-slate-200 text-slate-800');
@@ -255,48 +266,70 @@
         document.getElementById('conceptsMethodsTitle').textContent = currentLang.skills.conceptsMethods.title;
         renderPillSkills('conceptsMethodsSkills', currentLang.skills.conceptsMethods.items, 'bg-slate-200 text-slate-800');
 
+        // Languages (dynamic, no hardcoded index crash)
         document.getElementById('languagesMainTitle').textContent = currentLang.skills.languages.title;
-        document.getElementById('langFrTitle').textContent = currentLang.skills.languages.items[0].split(' - ')[0];
-        document.getElementById('langFrLevel').textContent = currentLang.skills.languages.items[0].split(' - ')[1];
-        document.getElementById('langEnTitle').textContent = currentLang.skills.languages.items[1].split(' - ')[0];
-        document.getElementById('langEnLevel').textContent = currentLang.skills.languages.items[1].split(' - ')[1];
-        document.getElementById('langEsTitle').textContent = currentLang.skills.languages.items[2].split(' - ')[0];
-        document.getElementById('langEsLevel').textContent = currentLang.skills.languages.items[2].split(' - ')[1];
-        document.getElementById('langItTitle').textContent = currentLang.skills.languages.items[3].split(' - ')[0];
-        document.getElementById('langItLevel').textContent = currentLang.skills.languages.items[3].split(' - ')[1];
-        document.getElementById('langDeTitle').textContent = currentLang.skills.languages.items[4].split(' - ')[0];
-        document.getElementById('langDeLevel').textContent = currentLang.skills.languages.items[4].split(' - ')[1];
+        const languagesContainer = document.getElementById('languagesContainer');
+        languagesContainer.innerHTML = '';
+        let hasToeicCanvas = false;
 
+        currentLang.skills.languages.items.forEach(entry => {
+            const parts = entry.split(' - ');
+            const name = parts[0] || entry;
+            const level = parts.slice(1).join(' - ');
 
-        // Hobbies Section
+            const wrapper = document.createElement('div');
+            const titleP = document.createElement('p');
+            titleP.className = 'font-semibold text-slate-800';
+            titleP.textContent = name;
+            wrapper.appendChild(titleP);
+
+            if (level) {
+                const levelP = document.createElement('p');
+                levelP.className = 'text-slate-600 text-sm';
+                levelP.textContent = level;
+                wrapper.appendChild(levelP);
+            }
+
+            if (entry.toUpperCase().includes('TOEIC')) {
+                const chartDiv = document.createElement('div');
+                chartDiv.className = 'chart-container mt-3';
+                const canvas = document.createElement('canvas');
+                canvas.id = 'toeicChart';
+                chartDiv.appendChild(canvas);
+                wrapper.appendChild(chartDiv);
+                hasToeicCanvas = true;
+            }
+
+            languagesContainer.appendChild(wrapper);
+        });
+
+        // Hobbies
         document.getElementById('hobbiesMainTitle').textContent = currentLang.hobbies.title;
         renderList('hobbiesContent', currentLang.hobbies.items);
 
-        // Re-render TOEIC chart if skills section is active
-        if (document.getElementById('skills').classList.contains('active')) {
-            renderToeicChart();
+        if (hasToeicCanvas && document.getElementById('skills').classList.contains('active')) {
+            renderToeicChart(currentLang.skills.toeicSubtext);
         }
 
-        // Set active button for the top language switcher
+        // Active lang button
         document.querySelectorAll('.top-lang-switcher button').forEach(button => {
             button.classList.remove('active');
         });
-        document.getElementById(`top-lang-${lang}`).classList.add('active');
+        const activeBtn = document.getElementById(`top-lang-${lang}`);
+        if (activeBtn) activeBtn.classList.add('active');
     }
 
-    // Helper function to render skill pills
     function renderPillSkills(divId, items, className) {
         const div = document.getElementById(divId);
         div.innerHTML = '';
         items.forEach(item => {
             const span = document.createElement('span');
-            span.className = `${className} font-medium py-1 px-3 rounded-full`;
+            span.className = `${className} font-medium py-1 px-3 rounded-full text-sm`;
             span.textContent = item;
             div.appendChild(span);
         });
     }
 
-    // Helper function to render simple list items (for hobbies and language details)
     function renderList(ulId, items) {
         const ul = document.getElementById(ulId);
         ul.innerHTML = '';
@@ -308,9 +341,9 @@
     }
 
     let toeicChartInstance = null;
-    function renderToeicChart() {
+    function renderToeicChart(subText) {
         const ctx = document.getElementById('toeicChart');
-        if (!ctx) return;
+        if (!ctx || typeof Chart === 'undefined') return;
 
         if (toeicChartInstance) {
             toeicChartInstance.destroy();
@@ -322,28 +355,20 @@
                 labels: ['Score TOEIC', 'Restant'],
                 datasets: [{
                     data: [900, 90],
-                     backgroundColor: (context) => {
-                         const { chart, dataIndex } = context;
-                         const { ctx, chartArea } = chart;
-
-                         if (!chartArea) {
-                             // Ce cas se produit au chargement initial du graphique
-                             return null;
-                         }
-
-                         if (dataIndex === 0) { // Partie du graphique pour le score
-                             const centerX = (chartArea.left + chartArea.right) / 2;
-                             const centerY = (chartArea.top + chartArea.bottom) / 2;
-                             const gradient = ctx.createConicGradient(Math.PI / 2, centerX, centerY);
-
-                             gradient.addColorStop(0, 'black');
-                             gradient.addColorStop(0.5, '#0284c7'); // sky-600
-
-                             return gradient;
-                         }
-                         // Partie "restante" du graphique
-                         return '#e2e8f0'; // slate-200
-                     },
+                    backgroundColor: (context) => {
+                        const { chart, dataIndex } = context;
+                        const { ctx: chartCtx, chartArea } = chart;
+                        if (!chartArea) return null;
+                        if (dataIndex === 0) {
+                            const centerX = (chartArea.left + chartArea.right) / 2;
+                            const centerY = (chartArea.top + chartArea.bottom) / 2;
+                            const gradient = chartCtx.createConicGradient(Math.PI / 2, centerX, centerY);
+                            gradient.addColorStop(0, '#0f172a');
+                            gradient.addColorStop(0.5, '#047857');
+                            return gradient;
+                        }
+                        return '#e2e8f0';
+                    },
                     borderColor: '#ffffff',
                     borderWidth: 4,
                     circumference: 180,
@@ -354,106 +379,86 @@
                 responsive: true,
                 maintainAspectRatio: false,
                 plugins: {
-                    legend: {
-                        display: false
-                    },
-                    tooltip: {
-                        enabled: false
-                    }
+                    legend: { display: false },
+                    tooltip: { enabled: false }
                 },
                 cutout: '70%',
             },
             plugins: [{
                 id: 'doughnutText',
-                afterDraw(chart, args, options) {
-                    const {ctx, chartArea: {width, height}} = chart;
-                    ctx.save();
-                    const text = '900';
-                    const subText = 'sur 990';
+                afterDraw(chart) {
+                    const { ctx: chartCtx, chartArea: { width, height } } = chart;
+                    chartCtx.save();
+                    chartCtx.font = 'bold 36px Inter';
+                    chartCtx.fillStyle = '#1e293b';
+                    chartCtx.textAlign = 'center';
+                    chartCtx.textBaseline = 'middle';
+                    chartCtx.fillText('900', width / 2, height / 1.5);
 
-                    ctx.font = 'bold 40px Inter';
-                    ctx.fillStyle = '#1e293b'; // slate-800
-                    ctx.textAlign = 'center';
-                    ctx.textBaseline = 'middle';
-                    ctx.fillText(text, width / 2, height / 1.5);
-
-                    ctx.font = '16px Inter';
-                    ctx.fillStyle = '#64748b'; // slate-500
-                    ctx.fillText(subText, width / 2, height / 1.5 + 30);
-                    ctx.restore();
+                    chartCtx.font = '15px Inter';
+                    chartCtx.fillStyle = '#64748b';
+                    chartCtx.fillText(subText || 'sur 990', width / 2, height / 1.5 + 28);
+                    chartCtx.restore();
                 }
             }]
         });
     }
 
-    // Function to set language and update URL
     function setLanguage(lang) {
-        // Update the URL hash to reflect the language, but don't force a page reload
         const url = new URL(window.location);
         url.searchParams.set('lang', lang);
-        window.history.pushState({}, '', url); // Update URL without reloading
+        window.history.pushState({}, '', url);
         renderContent(lang);
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-        // Dynamically load the translations.js script
         const script = document.createElement('script');
-        script.src = 'translations.js'; // Assuming translations.js is in the same directory
+        script.src = 'translations.js';
         script.onload = () => {
             const urlParams = new URLSearchParams(window.location.search);
-            const lang = urlParams.get('lang') || 'fr'; // Default to French
+            const rawLang = urlParams.get('lang') || 'fr';
+            const lang = ['fr', 'en', 'es'].includes(rawLang) ? rawLang : 'fr';
             renderContent(lang);
 
-            // Initialize SPA navigation after content is rendered
             const navLinks = document.querySelectorAll('.nav-link');
             const sections = document.querySelectorAll('.content-section');
 
             navLinks.forEach(link => {
                 link.addEventListener('click', function (e) {
                     e.preventDefault();
-
                     navLinks.forEach(l => l.classList.remove('active'));
                     this.classList.add('active');
 
-                    const targetId = this.getAttribute('data-section-id'); // Use data-section-id
-
+                    const targetId = this.getAttribute('data-section-id');
                     sections.forEach(section => {
-                        if (section.id === targetId) {
-                            section.classList.add('active');
-                        } else {
-                            section.classList.remove('active');
-                        }
+                        section.classList.toggle('active', section.id === targetId);
                     });
 
                     if (targetId === 'skills') {
-                        renderToeicChart();
+                        const t = window.translations[currentRenderedLang];
+                        renderToeicChart(t && t.skills && t.skills.toeicSubtext);
                     }
                 });
             });
 
-            // Set initial active section based on URL hash or default to 'about'
             const initialHash = window.location.hash.substring(1);
             const initialSectionId = initialHash || 'about';
             const initialNavLink = document.querySelector(`.nav-link[data-section-id="${initialSectionId}"]`);
             const initialSection = document.getElementById(initialSectionId);
 
-            if (initialNavLink) {
+            if (initialNavLink && initialSection) {
+                navLinks.forEach(l => l.classList.remove('active'));
+                sections.forEach(s => s.classList.remove('active'));
                 initialNavLink.classList.add('active');
-            }
-            if (initialSection) {
                 initialSection.classList.add('active');
                 if (initialSectionId === 'skills') {
-                    renderToeicChart();
+                    const t = window.translations[currentRenderedLang];
+                    renderToeicChart(t && t.skills && t.skills.toeicSubtext);
                 }
-            } else {
-                // Fallback to 'about' if initial section not found
-                document.getElementById('about').classList.add('active');
-                // Ensure the corresponding nav link is also active
-                document.querySelector(`.nav-link[data-section-id="about"]`).classList.add('active');
             }
         };
         script.onerror = () => {
-            console.error("Failed to load translations.js. Ensure it's in the correct path.");
+            console.error("Failed to load translations.js.");
         };
         document.head.appendChild(script);
     });

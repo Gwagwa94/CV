@@ -1,78 +1,83 @@
 const translations = {
   fr: {
     backButton: "Retour",
+    printButton: "Imprimer / PDF",
     header: {
       name: "Grégoire Baumann",
-      title: "Étudiant Ingénieur en Informatique",
-      schoolInfo: "Polytech Nancy, 5ème année, France | IA2R (Informatique, Automatique, Robotique et Réseaux)",
-      programInfo: "Programme SIR (Systèmes d'Information et Réseaux)"
+      title: "Ingénieur Développeur Fullstack et IA",
+      schoolInfo:
+        "Diplômé Polytech Nancy — Ingénieur STI (Systèmes et technologies de l'information)",
+      programInfo:
+        "Spécialité IA2R (Informatique, Automatique, Robotique & Réseaux) · Parcours SIR"
     },
     contact: {
-      location: "Saint-Maur-des-Fossés (94) FRANCE",
-      phoneFr: "Phone/SMS/WhatsApp: (+33) 06 14 47 66 27",
-      phoneEs: "Phone/SMS: (+34) 633 681 593",
-      email: "Email: gregoirebaumann94@gmail.com",
-      linkedin: "LinkedIn: linkedin.com/in/gregoire-baumann/",
-      onlineCV: "CV en ligne: gwagwa94.github.io/CV"
+      location: "Saint-Maur-des-Fossés (94), France",
+      phoneFr: "(+33) 06 14 47 66 27",
+      email: "gregoirebaumann94@gmail.com",
+      linkedin: "LinkedIn: Grégoire Baumann",
+      drivingLicense: "Permis B",
+      onlineCV: "gwagwa94.github.io/CV",
+      portfolio: "gregoirebaumann.fr"
     },
     nav: {
       about: "À Propos",
       experience: "Expérience",
       education: "Formation",
       skills: "Compétences",
-      hobbies: "Centres d'Intérêt",
-      onePageTitle: "Version one-page:"
+      hobbies: "Passe-temps",
+      onePageTitle: "Version one-page :"
     },
     about: {
       title: "À Propos",
-      text: "Je suis un étudiant ingénieur en informatique passionné par le développement logiciel, les systèmes embarqués et l'intelligence artificielle. Actuellement en 5ème année à Polytech Nancy, je me spécialise en Informatique, Automatique, Robotique et Réseaux (IA2R), avec un focus sur les Systèmes d'Information et Réseaux (SIR). Je recherche des opportunités pour appliquer mes compétences et apprendre de nouvelles technologies."
+      text: "Ingénieur Développeur Fullstack et IA diplômé de Polytech Nancy (spécialité IA2R, parcours SIR). Je conçois et refond des applications web et mobiles performantes (Next.js, React, React Native, TypeScript), des pipelines de migration et d'acquisition de données (Python, PostgreSQL, Prisma, ETL), des backends Java/Spring Boot, des agents IA ainsi que des systèmes embarqués STM32 en C/C++."
     },
     skills: {
       title: "Compétences",
+      toeicSubtext: "sur 990",
       programmingLanguages: {
-        title: "Langages de Programmation",
+        title: "Web, Full-Stack & Langages",
         items: [
-          "C, C++",
-          "JS, TS (React, React Native, Next)",
-          "Python (Flask, Machine Learning: PyTorch, SciKit (bases))",
-          "HTML, CSS",
-          "Java (Spring)",
-          "SQL"
+          "Next.js, React, React Native",
+          "JS / TS",
+          "Python (Flask)",
+          "Java, Spring Boot",
+          "SQL (PostgreSQL, Prisma, ETL)",
+          "C / C++"
         ]
       },
       embeddedSystems: {
-        title: "Systèmes Embarqués",
+        title: "IA, API & Embarqué",
         items: [
-          "CAN bus",
-          "Arduino, STM32, Raspberry Pi"
+          "API REST",
+          "Agents IA",
+          "STM32 (C++ POO)",
+          "Bus CAN"
         ]
       },
       toolsTech: {
-        title: "Outils & Technologies",
+        title: "Outils & Cloud",
         items: [
-          "Git (Github, Gitlab, BitBucket) CLI/GUI",
+          "Git (GitHub, GitLab)",
           "Docker",
-          "GCP (Database, OAuth 2.0, administration)",
-          "Jetbrains IDEs"
+          "Google Cloud Platform (GCP)",
+          "Prisma / ETL"
         ]
       },
       conceptsMethods: {
-        title: "Concepts & Méthodologies",
+        title: "Concepts & Méthodes",
         items: [
-          "Architecture et administration réseau (Cisco)",
-          "Traitement du signal",
-          "Programmation linéaire et non linéaire",
-          "AGILE, SOLID, KISS, DRY principles"
+          "Refactorisation, scalabilité & maintenabilité",
+          "Modélisation & optimisation (Python)",
+          "Principes AGILE, SOLID, KISS, DRY",
+          "Permis B"
         ]
       },
       languages: {
         title: "Langues",
         items: [
           "Français - Langue maternelle",
-          "Anglais - 900 TOEIC",
-          "Espagnol - En cours d'apprentissage (~A2 -> B1)",
-          "Italien - Bases",
-          "Allemand - Bases"
+          "Anglais - TOEIC 900 (B2/C1)",
+          "Espagnol - Pratique professionnelle"
         ]
       }
     },
@@ -80,52 +85,73 @@ const translations = {
       title: "Expérience",
       items: [
         {
+          company: "Explique-moi Pythagore, Saint-Maur",
+          role: "Ingénieur Fullstack / Data",
+          period: "Novembre 2025 – Décembre 2026",
+          description: [
+            "Refactorisation de l'application pour améliorer les performances, la scalabilité et la maintenabilité (TypeScript, React, React Native).",
+            "Migration de CouchDB vers Postgres (ETL, SQL, Prisma).",
+            "Développement de nouvelles fonctionnalités pour enrichir l'expérience utilisateur."
+          ]
+        },
+        {
+          company: "Indigo, Deauville",
+          role: "Agent d'exploitation (saisonnier)",
+          period: "Juillet 2026 – Septembre 2026",
+          description: [
+            "Gestion du parc de stationnement et service aux clients du site.",
+            "Accueil, intervention technique de premier niveau et assistance opérationnelle de terrain."
+          ]
+        },
+        {
+          company: "MUYU Café",
+          role: "Projet personnel / E-commerce",
+          period: "2026",
+          description: [
+            "Conception et développement d'une plateforme e-commerce par abonnement pour le café de spécialité."
+          ]
+        },
+        {
           company: "NRG Consulting, Madrid",
-          role: "Stagiaire Développeur Ingénieur",
-          period: "MAR - SEP 2025",
+          role: "Ingénieur Logiciel (stage)",
+          period: "Mars 2025 – Septembre 2025",
           description: [
-            "Développement de logiciels pour le stockage et le traitement d'indicateurs de trading.",
-            "Conception d'un programme exécutable permettant l'acquisition de données (internet, base de données), la modélisation mathématique et l'optimisation.",
-            "Application des principes SOLID, KISS, DRY. Langages utilisés : Python et SQL."
+            "Développement d'un logiciel de stockage et traitement d'indicateurs de trading (Python).",
+            "Conception d'un outil pour l'acquisition de données, la modélisation et l'optimisation (Python)."
           ]
         },
         {
-          company: "RATP, Fontenay-sous-Bois (94)",
-          role: "Stage Assistant Ingénieur",
-          period: "AVR - AOÛT 2024",
+          company: "RATP, Fontenay-sous-Bois",
+          role: "Développeur Fullstack (stage)",
+          period: "Avril 2024 – Août 2024",
           description: [
-            "Développement d'une application web interne facilitant l'utilisation d'algorithmes d'optimisation Python.",
-            "Mise en place d'une interface graphique interactive pour agir directement sur les entrées et les résultats de l'algorithme.",
-            "Technologies utilisées : React.js et Flask."
+            "Développement d'une application web interne exploitant des algorithmes d'optimisation Python (React, Flask).",
+            "Création d'une interface graphique interactive pour manipuler les données d'entrée/sortie (React)."
           ]
         },
         {
-          company: "Polytech Services Nancy",
-          role: "Responsable des Services et Systèmes Informatiques",
-          period: "SEP 2022 - JUIN 2023",
-          description: [
-            "Gestion et maintenance des infrastructures et services informatiques de la junior entreprise.",
-            "Participation active à la mise en place et à l'optimisation des outils digitaux.",
-            "Participation aux discussions administratives en tant que membre du bureau."
-          ]
-        },
-        {
-          company: "Robotech School Project — Division IT",
-          role: "Projet Scolaire",
+          company: "Robotech Nancy, Vandœuvre-lès-Nancy",
+          role: "Pôle informatique (projet scolaire)",
           period: "2023",
           description: [
-            "Programmation de contrôleurs STM32.",
-            "Application de la Programmation Orientée Objet (C, C++).",
-            "Résolution de problèmes en équipe et compréhension approfondie du fonctionnement d'un contrôleur dans le cadre des systèmes embarqués."
+            "Application des principes de la POO sur microcontrôleurs STM32 (C++)."
           ]
         },
         {
-          company: "Explique-moi Pythagore, Saint-Maur-des-Fossés (94)",
-          role: "Stage d'immersion en entreprise",
-          period: "Été 2021",
+          company: "Polytech Services Nancy, Vandœuvre-lès-Nancy",
+          role: "Responsable SI (Junior-Entreprise)",
+          period: "Septembre 2022 – Juin 2023",
           description: [
-            "Développement d'applications web et mobiles pour l'organisation de cours de soutien scolaire à domicile.",
-            "Technologies utilisées : React.js et React Native."
+            "Gestion et maintien des services numériques de la Junior-Entreprise.",
+            "Amélioration des outils numériques (Google Cloud Platform)."
+          ]
+        },
+        {
+          company: "Explique-moi Pythagore, Saint-Maur",
+          role: "Développeur Frontend (stage)",
+          period: "Juin 2021 – Août 2021",
+          description: [
+            "Développement d'applications web et mobile de soutien scolaire (React, React Native)."
           ]
         }
       ]
@@ -135,227 +161,45 @@ const translations = {
       items: [
         {
           school: "Polytech Nancy, Vandœuvre-lès-Nancy",
-          degree: "Ingénieur en Informatique",
-          period: "2022-2025",
+          degree: "Ingénieur STI (Systèmes et technologies de l'information)",
+          period: "Septembre 2022 – Septembre 2025",
           details: [
-            "Spécialité IA2R (Informatique, Automatique, Robótica et Réseaux)",
-            "Programme SIR (Systèmes d'Information et Réseaux)"
-          ]
-        },
-        {
-          school: "Polytech Sorbonne, Paris",
-          degree: "Programme Préparatoire Intégré (PEIP)",
-          period: "2020-2022",
-          details: [
-            "Parcours des Écoles d'Ingénieurs Polytech"
-          ]
-        },
-        {
-          school: "Lycée François Mansart, Saint-Maur-des-Fossés",
-          degree: "Baccalauréat Scientifique, Spécialité Sciences de l'Ingénieur",
-          period: "2018-2020",
-          details: [
-            "Mention Bien"
+            "Spécialité IA2R (Informatique, Automatique, Robotique & Réseaux)",
+            "Parcours SIR (Systèmes d'Information et Réseaux)"
           ]
         }
       ]
     },
     hobbies: {
-      title: "Centres d'Intérêt",
+      title: "Passe-temps",
       items: [
-        "J'aime beaucoup la musique. Je joue de la guitare depuis plus de 10 ans.",
-        "J'ai pratiqué différents sports (escrime, karaté, voile, etc.).",
-        "J'aime jouer aux échecs, aux jeux vidéo et discuter avec mes amis.",
-        "Je vais à la salle de sport 5 à 7 jours par semaine."
-      ]
-    }
-  },
-  es: {
-    backButton: "Volver",
-    header: {
-      name: "Grégoire Baumann",
-      title: "Estudiante de Ingeniería Informática",
-      schoolInfo: "Polytech Nancy, 5º año, Francia | IA2R (Informática, Automática, Robótica y Redes)",
-      programInfo: "Programa SIR (Sistemas de Información y Redes)"
-    },
-    contact: {
-      location: "Saint-Maur-des-Fossés (94) FRANCIA",
-      phoneFr: "Teléfono/SMS/WhatsApp: (+33) 06 14 47 66 27",
-      phoneEs: "Teléfono/SMS: (+34) 633 681 593",
-      email: "Correo electrónico: gregoirebaumann94@gmail.com",
-      linkedin: "LinkedIn: linkedin.com/in/gregoire-baumann/",
-      onlineCV: "CV en línea: gwagwa94.github.io/CV"
-    },
-    nav: {
-      about: "Acerca de",
-      experience: "Experiencia",
-      education: "Formación",
-      skills: "Habilidades",
-      hobbies: "Intereses",
-      onePageTitle: "Versión one-page",
-    },
-    about: {
-      title: "Acerca de",
-      text: "Soy un estudiante de ingeniería informática apasionado por el desarrollo de software, los sistemas embebidos y la inteligencia artificial. Actualmente en mi 5º año en Polytech Nancy, me especializo en Informática, Automática, Robótica y Redes (IA2R), con un enfoque en Sistemas de Información y Redes (SIR). Busco oportunidades para aplicar mis habilidades y aprender nuevas tecnologías."
-    },
-    skills: {
-      title: "Habilidades",
-      programmingLanguages: {
-        title: "Lenguajes de Programación",
-        items: [
-          "C, C++",
-          "JS, TS (React, React Native, Next)",
-          "Python (Flask, Machine Learning: PyTorch, SciKit (básico))",
-          "HTML, CSS",
-          "Java (Spring)",
-          "SQL"
-        ]
-      },
-      embeddedSystems: {
-        title: "Sistemas Embebidos",
-        items: [
-          "CAN bus",
-          "Arduino, STM32, Raspberry Pi"
-        ]
-      },
-      toolsTech: {
-        title: "Herramientas y Tecnologías",
-        items: [
-          "Git (Github, Gitlab, BitBucket) CLI/GUI",
-          "Docker",
-          "GCP (Base de Datos, OAuth 2.0, administración)",
-          "IDEs Jetbrains"
-        ]
-      },
-      conceptsMethods: {
-        title: "Conceptos y Metodologías",
-        items: [
-          "Arquitectura y administración de red (Cisco)",
-          "Procesamiento de señales",
-          "Programación lineal y no lineal",
-          "Principios AGILE, SOLID, KISS, DRY"
-        ]
-      },
-      languages: {
-        title: "Idiomas",
-        items: [
-          "Francés - Lengua materna",
-          "Inglés - 900 TOEIC",
-          "Español - En aprendizaje (~A2 -> B1)",
-          "Italiano - Básico",
-          "Alemán - Básico"
-        ]
-      }
-    },
-    experience: {
-      title: "Experiencia",
-      items: [
-        {
-          company: "NRG Consulting, Madrid",
-          role: "Becario Ingeniero Desarrollador",
-          period: "MAR - SEP 2025",
-          description: [
-            "Desarrollo de software para el almacenamiento y tratamiento de indicadores de trading.",
-            "Diseño de un programa ejecutable que permite la adquisición de datos (internet, base de datos), modelado matemático y optimización.",
-            "Aplicación de los principios SOLID, KISS, DRY. Lenguajes utilizados: Python y SQL."
-          ]
-        },
-        {
-          company: "RATP, Fontenay-sous-Bois (94)",
-          role: "Prácticas de Ingeniero Asistente",
-          period: "ABR - AGO 2024",
-          description: [
-            "Desarrollo de una aplicación web interna para facilitar el uso de algoritmos de optimización en Python.",
-            "Implementación de una interfaz gráfica interactiva para actuar directamente sobre las entradas y los resultados del algoritmo.",
-            "Tecnologías utilizadas: React.js y Flask."
-          ]
-        },
-        {
-          company: "Polytech Services Nancy",
-          role: "Responsable de Servicios y Sistemas Informáticos",
-          period: "SEP 2022 - JUN 2023",
-          description: [
-            "Gestión y mantenimiento de las infraestructuras y servicios informáticos de la junior empresa.",
-            "Participación activa en la implementación y optimización de herramientas digitales.",
-            "Participación en discusiones administrativas como miembro de la junta directiva."
-          ]
-        },
-        {
-          company: "Proyecto Escolar Robotech — División IT",
-          role: "Proyecto Escolar",
-          period: "2023",
-          description: [
-            "Programación de controladores STM32.",
-            "Aplicación de la Programación Orientada a Objetos (C, C++).",
-            "Resolución de problemas en equipo y comprensión profunda del funcionamiento de un controlador en el contexto de sistemas embebidos."
-          ]
-        },
-        {
-          company: "Explique-moi Pythagore, Saint-Maur-des-Fossés (94)",
-          role: "Prácticas de inmersión en empresa",
-          period: "Verano 2021",
-          description: [
-            "Desarrollo de aplicaciones web y móviles para la organización de clases particulares a domicilio.",
-            "Tecnologías utilizadas: React.js y React Native."
-          ]
-        }
-      ]
-    },
-    education: {
-      title: "Formación",
-      items: [
-        {
-          school: "Polytech Nancy, Vandœuvre-lès-Nancy",
-          degree: "Ingeniero en Informática",
-          period: "2022-2025",
-          details: [
-            "Especialidad IA2R (Informática, Automática, Robótica y Redes)",
-            "Programa SIR (Sistemas de Información y Redes)"
-          ]
-        },
-        {
-          school: "Polytech Sorbonne, París",
-          degree: "Programa Preparatorio Integrado (PEIP)",
-          period: "2020-2022",
-          details: [
-            "Recorrido de las Escuelas de Ingeniería Polytech"
-          ]
-        },
-        {
-          school: "Lycée François Mansart, Saint-Maur-des-Fossés",
-          degree: "Bachillerato Científico, Especialidad Ciencias de la Ingeniería",
-          period: "2018-2020",
-          details: [
-            "Mención Bien"
-          ]
-        }
-      ]
-    },
-    hobbies: {
-      title: "Intereses",
-      items: [
-        "Me gusta mucho la música. Toco la guitarra desde hace más de 10 años.",
-        "He practicado diferentes deportes (esgrima, kárate, vela, etc.).",
-        "Me gusta jugar al ajedrez, a los videojuegos y charlar con mis amigos.",
-        "Voy al gimnasio 5 a 7 veces a la semana."
+        "J'aime la musique et les sports (escrime, karaté, voile).",
+        "Je joue aux échecs, jeux vidéo, et me passionne pour les technologies, la biologie et le développement personnel.",
+        "Bénévole annuel pour un marché de Noël.",
+        "Membre de l'association Espaces Verts de Polytech Nancy.",
+        "Voyage en autonomie d'un mois et demi au Pérou (Lima, Arequipa, Cusco, trek du Salkantay, Puno, Bolivie)."
       ]
     }
   },
   en: {
     backButton: "Back",
+    printButton: "Print / PDF",
     header: {
       name: "Grégoire Baumann",
-      title: "Computer Science Engineering Student",
-      schoolInfo: "Polytech Nancy, 5th year, France | IA2R (Computer Science, Automation, Robotics & Networks)",
-      programInfo: "SIR Program (Information Systems and Networks)"
+      title: "Full-Stack & AI Software Engineer",
+      schoolInfo:
+        "Polytech Nancy Graduate — Master of Engineering in Computer Science (STI)",
+      programInfo:
+        "Major IA2R (Computer Science, Automation, Robotics & Networks) · SIR Track"
     },
     contact: {
-      location: "Saint-Maur-des-Fossés (94) FRANCE",
-      phoneFr: "Phone/SMS/WhatsApp: (+33) 06 14 47 66 27",
-      phoneEs: "Phone/SMS: (+34) 633 681 593",
-      email: "Email: gregoirebaumann94@gmail.com",
-      linkedin: "LinkedIn: linkedin.com/in/gregoire-baumann/",
-      onlineCV: "Online CV: gwagwa94.github.io/CV"
+      location: "Saint-Maur-des-Fossés (94), France",
+      phoneFr: "(+33) 06 14 47 66 27",
+      email: "gregoirebaumann94@gmail.com",
+      linkedin: "LinkedIn: Grégoire Baumann",
+      drivingLicense: "Driver's License (Category B)",
+      onlineCV: "gwagwa94.github.io/CV",
+      portfolio: "gregoirebaumann.fr"
     },
     nav: {
       about: "About",
@@ -367,54 +211,55 @@ const translations = {
     },
     about: {
       title: "About",
-      text: "I am a computer science engineering student passionate about software development, embedded systems, and artificial intelligence. Currently in my 5th year at Polytech Nancy, I specialize in Computer Science, Automation, Robotics & Networks (IA2R), with a focus on Information Systems and Networks (SIR). I am seeking opportunities to apply my skills and learn new technologies."
+      text: "Full-Stack & AI Software Engineer graduated from Polytech Nancy (IA2R major, SIR track). I design and refactor scalable web and mobile applications (Next.js, React, React Native, TypeScript), data migration and ingestion pipelines (Python, PostgreSQL, Prisma, ETL), Java/Spring Boot backends, AI agents, and C/C++ STM32 embedded systems."
     },
     skills: {
       title: "Skills",
+      toeicSubtext: "out of 990",
       programmingLanguages: {
-        title: "Programming Languages",
+        title: "Web, Full-Stack & Languages",
         items: [
-          "C, C++",
-          "JS, TS (React, React Native, Next)",
-          "Python (Flask, Machine Learning: PyTorch, SciKit (basic))",
-          "HTML, CSS",
-          "Java (Spring)",
-          "SQL"
+          "Next.js, React, React Native",
+          "JS / TS",
+          "Python (Flask)",
+          "Java, Spring Boot",
+          "SQL (PostgreSQL, Prisma, ETL)",
+          "C / C++"
         ]
       },
       embeddedSystems: {
-        title: "Embedded Systems",
+        title: "AI, APIs & Embedded",
         items: [
-          "CAN bus",
-          "Arduino, STM32, Raspberry Pi"
+          "REST APIs",
+          "AI Agents",
+          "STM32 (C++ OOP)",
+          "CAN Bus"
         ]
       },
       toolsTech: {
-        title: "Tools & Technologies",
+        title: "Tools & Cloud",
         items: [
-          "Git (Github, Gitlab, BitBucket) CLI/GUI",
+          "Git (GitHub, GitLab)",
           "Docker",
-          "GCP (Database, OAuth 2.0, administration)",
-          "Jetbrains IDEs"
+          "Google Cloud Platform (GCP)",
+          "Prisma / ETL"
         ]
       },
       conceptsMethods: {
-        title: "Concepts & Methodologies",
+        title: "Concepts & Methods",
         items: [
-          "Network Architecture & Administration (Cisco)",
-          "Signal Processing",
-          "Linear and Non-Linear Programming",
-          "AGILE, SOLID, KISS, DRY Principles"
+          "Refactoring, scalability & maintainability",
+          "Data modeling & optimization (Python)",
+          "AGILE, SOLID, KISS, DRY principles",
+          "Driver's License (Category B)"
         ]
       },
       languages: {
         title: "Languages",
         items: [
-          "French - Native language",
-          "English - 900 TOEIC",
-          "Spanish - Learning (~A2 -> B1)",
-          "Italian - Basic",
-          "German - Basic"
+          "French - Native",
+          "English - TOEIC 900 (B2/C1)",
+          "Spanish - Professional proficiency"
         ]
       }
     },
@@ -422,52 +267,73 @@ const translations = {
       title: "Experience",
       items: [
         {
+          company: "Explique-moi Pythagore, Saint-Maur",
+          role: "Full-Stack / Data Engineer",
+          period: "November 2025 – December 2026",
+          description: [
+            "Refactored the application to improve performance, scalability, and maintainability (TypeScript, React, React Native).",
+            "Migrated database from CouchDB to Postgres (ETL, SQL, Prisma).",
+            "Built new features to enrich the user experience."
+          ]
+        },
+        {
+          company: "Indigo, Deauville",
+          role: "Operations Agent (Seasonal)",
+          period: "July 2026 – September 2026",
+          description: [
+            "Managed parking facilities and on-site customer service.",
+            "Visitor reception, first-level technical interventions, and operational field assistance."
+          ]
+        },
+        {
+          company: "MUYU Café",
+          role: "Personal Project / E-commerce",
+          period: "2026",
+          description: [
+            "Designed and built a subscription-based e-commerce platform for specialty coffee."
+          ]
+        },
+        {
           company: "NRG Consulting, Madrid",
-          role: "Developer Engineer Intern",
-          period: "MAR - SEP 2025",
+          role: "Software Engineer (Internship)",
+          period: "March 2025 – September 2025",
           description: [
-            "Developed software for trading indicators storage and treatment.",
-            "Designed an executable program allowing data acquisition (internet, database), mathematical modeling, and optimization.",
-            "Applied SOLID, KISS, DRY principles. Languages used: Python and SQL."
+            "Developed software for storing and processing energy trading indicators (Python).",
+            "Designed a tool for data acquisition, modeling, and optimization (Python)."
           ]
         },
         {
-          company: "RATP, Fontenay-sous-Bois (94)",
-          role: "Assistant Engineer Internship",
-          period: "APR - AUG 2024",
+          company: "RATP, Fontenay-sous-Bois",
+          role: "Full-Stack Developer (Internship)",
+          period: "April 2024 – August 2024",
           description: [
-            "Developed an internal web application to facilitate the use of Python optimization algorithms.",
-            "Implemented an interactive graphical interface to directly manipulate algorithm inputs and results.",
-            "Technologies used: React.js and Flask."
+            "Developed an internal web application leveraging Python optimization algorithms (React, Flask).",
+            "Created an interactive graphical interface to manipulate input/output data (React)."
           ]
         },
         {
-          company: "Polytech Services Nancy",
-          role: "Head of IT Services and Systems",
-          period: "SEP 2022 - JUN 2023",
-          description: [
-            "Managed and maintained the IT infrastructures and services of the junior enterprise.",
-            "Actively participated in the implementation and optimization of digital tools.",
-            "Participated in administrative discussions as a board member."
-          ]
-        },
-        {
-          company: "Robotech School Project — IT Division",
-          role: "School Project",
+          company: "Robotech Nancy, Vandœuvre-lès-Nancy",
+          role: "IT Division (Academic Project)",
           period: "2023",
           description: [
-            "Programmed STM32 controllers.",
-            "Applied Object-Oriented Programming (C, C++).",
-            "Team problem-solving and in-depth understanding of how a controller works in embedded systems context."
+            "Applied Object-Oriented Programming principles on STM32 microcontrollers (C++)."
           ]
         },
         {
-          company: "Explique-moi Pythagore, Saint-Maur-des-Fossés (94)",
-          role: "Company Immersion Internship",
-          period: "Summer 2021",
+          company: "Polytech Services Nancy, Vandœuvre-lès-Nancy",
+          role: "Head of IT Systems (Junior Enterprise)",
+          period: "September 2022 – June 2023",
           description: [
-            "Developed web and mobile applications for organizing home tutoring classes.",
-            "Technologies used: React.js and React Native."
+            "Managed and maintained digital services for the Junior Enterprise.",
+            "Improved internal digital tools (Google Cloud Platform)."
+          ]
+        },
+        {
+          company: "Explique-moi Pythagore, Saint-Maur",
+          role: "Frontend Developer (Internship)",
+          period: "June 2021 – August 2021",
+          description: [
+            "Developed web and mobile tutoring applications (React, React Native)."
           ]
         }
       ]
@@ -477,42 +343,210 @@ const translations = {
       items: [
         {
           school: "Polytech Nancy, Vandœuvre-lès-Nancy",
-          degree: "Computer Science Engineer",
-          period: "2022-2025",
+          degree:
+            "Engineering Degree in Information Systems & Technology (STI)",
+          period: "September 2022 – September 2025",
           details: [
             "Specialization IA2R (Computer Science, Automation, Robotics & Networks)",
-            "SIR Program (Information Systems and Networks)"
-          ]
-        },
-        {
-          school: "Polytech Sorbonne, Paris",
-          degree: "Integrated Preparatory Program (PEIP)",
-          period: "2020-2022",
-          details: [
-            "Polytech Engineering Schools Preparatory Program"
-          ]
-        },
-        {
-          school: "Lycée François Mansart, Saint-Maur-des-Fossés",
-          degree: "Scientific Baccalaureate, Engineering Sciences Specialization",
-          period: "2018-2020",
-          details: [
-            "With honors (\"Mention Bien\")"
+            "SIR Track (Information Systems & Networks)"
           ]
         }
       ]
     },
     hobbies: {
-      title: "Hobbies",
+      title: "Hobbies & Interests",
       items: [
-        "I love music. I have been playing the guitar for over 10 years.",
-        "I have practiced various sports (fencing, karate, sailing, etc.).",
-        "I enjoy playing chess, video games, and chatting with my friends.",
-        "I go to the gym 5 to 7 times a week."
+        "Passionate about music and sports (fencing, karate, sailing).",
+        "I play chess and video games, with strong interests in technology, biology, and personal development.",
+        "Annual volunteer for a Christmas market.",
+        "Member of the Espaces Verts association at Polytech Nancy.",
+        "1.5-month solo backpacking trip across Peru and Bolivia (Lima, Arequipa, Cusco, Salkantay trek, Puno, Bolivia)."
+      ]
+    }
+  },
+  es: {
+    backButton: "Volver",
+    printButton: "Imprimir / PDF",
+    header: {
+      name: "Grégoire Baumann",
+      title: "Ingeniero Desarrollador Fullstack e IA",
+      schoolInfo:
+        "Graduado en Polytech Nancy — Ingeniero STI (Sistemas y Tecnologías de la Información)",
+      programInfo:
+        "Especialidad IA2R (Informática, Automática, Robótica y Redes) · Itinerario SIR"
+    },
+    contact: {
+      location: "Saint-Maur-des-Fossés (94), Francia",
+      phoneFr: "(+33) 06 14 47 66 27",
+      email: "gregoirebaumann94@gmail.com",
+      linkedin: "LinkedIn: Grégoire Baumann",
+      drivingLicense: "Permiso de conducir B",
+      onlineCV: "gwagwa94.github.io/CV",
+      portfolio: "gregoirebaumann.fr"
+    },
+    nav: {
+      about: "Acerca de",
+      experience: "Experiencia",
+      education: "Formación",
+      skills: "Competencias",
+      hobbies: "Pasatiempos",
+      onePageTitle: "Versión one-page:"
+    },
+    about: {
+      title: "Acerca de",
+      text: "Ingeniero Desarrollador Fullstack e IA graduado en Polytech Nancy (especialidad IA2R, itinerario SIR). Diseño y refactorizo aplicaciones web y móviles de alto rendimiento (Next.js, React, React Native, TypeScript), pipelines de migración y adquisición de datos (Python, PostgreSQL, Prisma, ETL), backends Java/Spring Boot, agentes de IA y sistemas embebidos STM32 en C/C++."
+    },
+    skills: {
+      title: "Competencias",
+      toeicSubtext: "sobre 990",
+      programmingLanguages: {
+        title: "Web, Full-Stack y Lenguajes",
+        items: [
+          "Next.js, React, React Native",
+          "JS / TS",
+          "Python (Flask)",
+          "Java, Spring Boot",
+          "SQL (PostgreSQL, Prisma, ETL)",
+          "C / C++"
+        ]
+      },
+      embeddedSystems: {
+        title: "IA, APIs y Embebidos",
+        items: [
+          "API REST",
+          "Agentes IA",
+          "STM32 (C++ POO)",
+          "Bus CAN"
+        ]
+      },
+      toolsTech: {
+        title: "Herramientas y Cloud",
+        items: [
+          "Git (GitHub, GitLab)",
+          "Docker",
+          "Google Cloud Platform (GCP)",
+          "Prisma / ETL"
+        ]
+      },
+      conceptsMethods: {
+        title: "Conceptos y Metodologías",
+        items: [
+          "Refactorización, escalabilidad y mantenibilidad",
+          "Modelado y optimización (Python)",
+          "Principios AGILE, SOLID, KISS, DRY",
+          "Permiso de conducir B"
+        ]
+      },
+      languages: {
+        title: "Idiomas",
+        items: [
+          "Francés - Lengua materna",
+          "Inglés - TOEIC 900 (B2/C1)",
+          "Español - Práctica profesional"
+        ]
+      }
+    },
+    experience: {
+      title: "Experiencia",
+      items: [
+        {
+          company: "Explique-moi Pythagore, Saint-Maur",
+          role: "Ingeniero Fullstack / Datos",
+          period: "Noviembre 2025 – Diciembre 2026",
+          description: [
+            "Refactorización de la aplicación para mejorar el rendimiento, la escalabilidad y la mantenibilidad (TypeScript, React, React Native).",
+            "Migración de CouchDB a Postgres (ETL, SQL, Prisma).",
+            "Desarrollo de nuevas funcionalidades para enriquecer la experiencia de usuario."
+          ]
+        },
+        {
+          company: "Indigo, Deauville",
+          role: "Agente de explotación (temporal)",
+          period: "Julio 2026 – Septiembre 2026",
+          description: [
+            "Gestión del aparcamiento y atención al cliente en las instalaciones.",
+            "Recepción, intervención técnica de primer nivel y asistencia operativa en terreno."
+          ]
+        },
+        {
+          company: "MUYU Café",
+          role: "Proyecto personal / E-commerce",
+          period: "2026",
+          description: [
+            "Diseño y desarrollo de una plataforma e-commerce por suscripción para café de especialidad."
+          ]
+        },
+        {
+          company: "NRG Consulting, Madrid",
+          role: "Ingeniero de Software (prácticas)",
+          period: "Marzo 2025 – Septiembre 2025",
+          description: [
+            "Desarrollo de software para almacenamiento y tratamiento de indicadores de trading (Python).",
+            "Diseño de una herramienta para la adquisición de datos, modelado y optimización (Python)."
+          ]
+        },
+        {
+          company: "RATP, Fontenay-sous-Bois",
+          role: "Desarrollador Fullstack (prácticas)",
+          period: "Abril 2024 – Agosto 2024",
+          description: [
+            "Desarrollo de una aplicación web interna con algoritmos de optimización en Python (React, Flask).",
+            "Creación de una interfaz gráfica interactiva para manipular datos de entrada/salida (React)."
+          ]
+        },
+        {
+          company: "Robotech Nancy, Vandœuvre-lès-Nancy",
+          role: "Área de informática (proyecto académico)",
+          period: "2023",
+          description: [
+            "Aplicación de principios de POO en microcontroladores STM32 (C++)."
+          ]
+        },
+        {
+          company: "Polytech Services Nancy, Vandœuvre-lès-Nancy",
+          role: "Responsable de Sistemas (Junior-Empresa)",
+          period: "Septiembre 2022 – Junio 2023",
+          description: [
+            "Gestión y mantenimiento de los servicios digitales de la Junior-Empresa.",
+            "Mejora de herramientas digitales (Google Cloud Platform)."
+          ]
+        },
+        {
+          company: "Explique-moi Pythagore, Saint-Maur",
+          role: "Desarrollador Frontend (prácticas)",
+          period: "Junio 2021 – Agosto 2021",
+          description: [
+            "Desarrollo de aplicaciones web y móviles de clases particulares (React, React Native)."
+          ]
+        }
+      ]
+    },
+    education: {
+      title: "Formación",
+      items: [
+        {
+          school: "Polytech Nancy, Vandœuvre-lès-Nancy",
+          degree:
+            "Ingeniero STI (Sistemas y Tecnologías de la Información)",
+          period: "Septiembre 2022 – Septiembre 2025",
+          details: [
+            "Especialidad IA2R (Informática, Automática, Robótica y Redes)",
+            "Itinerario SIR (Sistemas de Información y Redes)"
+          ]
+        }
+      ]
+    },
+    hobbies: {
+      title: "Pasatiempos",
+      items: [
+        "Apasionado por la música y los deportes (esgrima, kárate, vela).",
+        "Juego al ajedrez y videojuegos; me interesan la tecnología, la biología y el desarrollo personal.",
+        "Voluntario anual en un mercado navideño.",
+        "Miembro de la asociación Espaces Verts de Polytech Nancy.",
+        "Viaje en autonomía de un mes y medio por Perú y Bolivia (Lima, Arequipa, Cusco, trek del Salkantay, Puno, Bolivia)."
       ]
     }
   }
 };
 
-// Make translations object globally accessible
 window.translations = translations;
