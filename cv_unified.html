@@ -350,21 +350,26 @@
     }
 
     .skills-table th {
-      background-color: var(--accent-soft);
+      background-color: transparent;
       color: var(--ink);
       font-weight: 700;
       text-align: left;
-      padding: 4px 7px;
-      border: 1px solid var(--border);
+      padding: 2px 12px 2px 0;
+      border: none;
       font-size: 0.71rem;
     }
 
     .skills-table td {
       vertical-align: top;
-      padding: 5px 7px;
-      border: 1px solid var(--border);
+      padding: 1px 12px 2px 0;
+      border: none;
       color: var(--ink-sec);
       word-wrap: break-word;
+    }
+
+    .skills-table th:last-child,
+    .skills-table td:last-child {
+      padding-right: 0;
     }
 
     .classic-list {
@@ -510,7 +515,8 @@
       }
 
       .skills-table td {
-        margin-bottom: 6px;
+        padding: 0 0 6px;
+        margin-bottom: 0;
       }
 
       .skills-table td::before {
@@ -611,11 +617,16 @@
 
       .skills-table th {
         font-size: 7pt;
-        padding: 3px 5px;
+        padding: 1.5px 10px 1.5px 0;
       }
 
       .skills-table td {
-        padding: 3.5px 5px;
+        padding: 1px 10px 1.5px 0;
+      }
+
+      .skills-table th:last-child,
+      .skills-table td:last-child {
+        padding-right: 0;
       }
 
       .skills-table td::before {
