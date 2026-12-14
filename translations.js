@@ -16,7 +16,9 @@ const translations = {
       backToInteractive: "CV interactif",
       printBtn: "Imprimer / PDF",
       demoLiveCta: "Ouvrir la démo live",
-      demoSectionTitle: "Projet démo CesiumJS"
+      demoSectionTitle: "Projet démo CesiumJS",
+      layoutClassic: "Classique (sans photo)",
+      layoutPhoto: "2 colonnes (avec photo)"
     },
     header: {
       name: "Grégoire Baumann",
@@ -224,7 +226,9 @@ const translations = {
       backToInteractive: "Interactive CV",
       printBtn: "Print / PDF",
       demoLiveCta: "Open live demo",
-      demoSectionTitle: "CesiumJS Demo Project"
+      demoSectionTitle: "CesiumJS Demo Project",
+      layoutClassic: "Classic (no photo)",
+      layoutPhoto: "2-column (with photo)"
     },
     header: {
       name: "Grégoire Baumann",
@@ -433,7 +437,9 @@ const translations = {
       backToInteractive: "CV interactivo",
       printBtn: "Imprimir / PDF",
       demoLiveCta: "Abrir demo en vivo",
-      demoSectionTitle: "Proyecto demo CesiumJS"
+      demoSectionTitle: "Proyecto demo CesiumJS",
+      layoutClassic: "Clásico (sin foto)",
+      layoutPhoto: "2 columnas (con foto)"
     },
     header: {
       name: "Grégoire Baumann",

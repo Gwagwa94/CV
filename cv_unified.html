@@ -47,7 +47,7 @@
       position: sticky;
       top: 0;
       z-index: 30;
-      background-color: rgba(255, 255, 255, 0.95);
+      background-color: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
     }
@@ -60,14 +60,15 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 10px 14px;
     }
 
     .toolbar-left,
     .toolbar-right {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
     }
 
     .tool-btn {
@@ -102,6 +103,74 @@
       color: #ffffff;
     }
 
+    /* Accessible Pill Toggle Switch */
+    .layout-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: #f8faf9;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .switch-label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: color 0.15s ease;
+    }
+
+    .switch-label.active {
+      color: var(--ink);
+    }
+
+    .switch-input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+      margin: 0;
+    }
+
+    .switch-track {
+      position: relative;
+      display: inline-block;
+      width: 36px;
+      height: 20px;
+      border-radius: 999px;
+      background-color: #cbd5e1;
+      transition: background-color 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .switch-thumb {
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      background-color: #ffffff;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.25);
+      transition: transform 0.2s ease;
+    }
+
+    .switch-input:checked + .switch-track {
+      background-color: var(--accent);
+    }
+
+    .switch-input:checked + .switch-track .switch-thumb {
+      transform: translateX(16px);
+    }
+
+    .switch-input:focus-visible + .switch-track {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
     .lang-group {
       display: inline-flex;
       background-color: #f8faf9;
@@ -127,7 +196,7 @@
       color: #ffffff;
     }
 
-    /* A4 Sheet */
+    /* A4 Sheet Wrapper */
     .sheet {
       max-width: 210mm;
       margin: 22px auto 40px;
@@ -135,24 +204,181 @@
       border: 1px solid var(--border);
       box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
       border-radius: 8px;
-      padding: 13mm 14mm;
+      padding: 13mm 15mm;
+    }
+
+    .section-title-bar {
+      margin: 0 0 7px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 3px;
+    }
+
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .exp-item {
+      page-break-inside: avoid;
+    }
+
+    .exp-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 10px;
+    }
+
+    .exp-title {
+      margin: 0;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .exp-title span {
+      font-weight: 500;
+      font-style: italic;
+      color: var(--ink-sec);
+    }
+
+    .exp-period {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .exp-bullets {
+      margin: 3px 0 0;
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.76rem;
+      line-height: 1.4;
+      color: var(--ink-sec);
+    }
+
+    .demo-box {
+      border: 1px solid #a7f3d0;
+      background-color: var(--accent-soft);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 0.76rem;
+      color: var(--ink-sec);
+    }
+
+    .demo-box strong {
+      color: var(--ink);
+    }
+
+    .demo-box a {
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* ---------- CLASSIC 1-COLUMN NO-PHOTO LAYOUT (DEFAULT) ---------- */
+    .classic-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .classic-header {
+      text-align: center;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .classic-header h1 {
+      margin: 0;
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .classic-role {
+      margin: 3px 0 0;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .classic-degree {
+      margin: 2px 0 0;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .classic-contact {
+      margin-top: 8px;
+      font-size: 0.76rem;
+      color: var(--ink-sec);
+      line-height: 1.55;
+    }
+
+    .classic-contact a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-color: #a7f3d0;
+      text-underline-offset: 2px;
+    }
+
+    .classic-skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .classic-skill-heading {
+      margin: 0 0 4px;
+      font-size: 0.77rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .classic-list {
+      margin: 0;
+      padding-left: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.74rem;
+      line-height: 1.38;
+      color: var(--ink-sec);
+    }
+
+    /* ---------- 2-COLUMN WITH PHOTO LAYOUT ---------- */
+    .photo-layout {
       display: grid;
       grid-template-columns: 31% minmax(0, 1fr);
       gap: 9mm;
     }
 
-    /* Left Rail */
     .rail {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 13px;
       border-right: 1px solid var(--border);
       padding-right: 7mm;
     }
 
     .rail-photo-wrap {
-      width: 112px;
-      height: 112px;
+      width: 110px;
+      height: 110px;
       border-radius: 999px;
       overflow: hidden;
       border: 2px solid #cbd5e1;
@@ -175,13 +401,13 @@
       align-items: center;
       justify-content: center;
       font-family: var(--font-mono);
-      font-size: 1.6rem;
+      font-size: 1.5rem;
       font-weight: 700;
     }
 
     .rail-name {
       margin: 0;
-      font-size: 1.45rem;
+      font-size: 1.42rem;
       font-weight: 700;
       line-height: 1.12;
       letter-spacing: -0.02em;
@@ -207,7 +433,6 @@
     }
 
     .rail-contact a {
-      color: var(--ink-sec);
       text-decoration: underline;
       text-decoration-color: #cbd5e1;
       text-underline-offset: 2px;
@@ -217,18 +442,6 @@
       color: var(--accent);
     }
 
-    .rail-section-title,
-    .main-section-title {
-      margin: 0 0 7px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      border-bottom: 1.5px solid var(--accent);
-      padding-bottom: 3px;
-    }
-
     .rail-block-text {
       margin: 0;
       font-size: 0.74rem;
@@ -236,102 +449,31 @@
       color: var(--ink-sec);
     }
 
-    .rail-list {
-      margin: 0;
-      padding-left: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      font-size: 0.73rem;
-      line-height: 1.4;
-      color: var(--ink-sec);
-    }
-
-    /* Right Main Column */
     .main-col {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 13px;
       min-width: 0;
     }
 
-    .exp-list {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
-
-    .exp-item {
-      page-break-inside: avoid;
-    }
-
-    .exp-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4px 10px;
-    }
-
-    .exp-title {
-      margin: 0;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--ink);
-    }
-
-    .exp-title span {
-      font-weight: 500;
-      font-style: italic;
-      color: var(--ink-sec);
-    }
-
-    .exp-period {
-      font-family: var(--font-mono);
-      font-size: 0.67rem;
-      font-weight: 600;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .exp-bullets {
-      margin: 3px 0 0;
-      padding-left: 15px;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      font-size: 0.74rem;
-      line-height: 1.38;
-      color: var(--ink-sec);
-    }
-
-    .demo-box {
-      border: 1px solid #a7f3d0;
-      background-color: var(--accent-soft);
-      border-radius: 6px;
-      padding: 8px 10px;
-      font-size: 0.74rem;
-      color: var(--ink-sec);
-    }
-
-    .demo-box strong {
-      color: var(--ink);
-    }
-
-    .demo-box a {
-      color: var(--accent);
-      font-family: var(--font-mono);
-      font-weight: 600;
-      text-decoration: underline;
+    .is-hidden {
+      display: none !important;
     }
 
     @media (max-width: 780px) {
       .sheet {
         margin: 12px 10px 28px;
         padding: 18px 16px;
+      }
+
+      .classic-skills-grid {
         grid-template-columns: 1fr;
-        gap: 20px;
+        gap: 10px;
+      }
+
+      .photo-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
       }
 
       .rail {
@@ -366,43 +508,60 @@
         border: none;
         box-shadow: none;
         border-radius: 0;
+      }
+
+      .classic-layout {
+        gap: 8px;
+      }
+
+      .classic-header {
+        padding-bottom: 6px;
+      }
+
+      .classic-header h1 {
+        font-size: 1.45rem;
+      }
+
+      .classic-skills-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+      }
+
+      .photo-layout {
         grid-template-columns: 31% minmax(0, 1fr);
         gap: 7mm;
       }
 
       .rail {
         padding-right: 5mm;
-        gap: 10px;
+        gap: 9px;
       }
 
       .rail-photo-wrap {
-        width: 96px;
-        height: 96px;
+        width: 92px;
+        height: 92px;
       }
 
       .rail-name {
-        font-size: 1.3rem;
+        font-size: 1.25rem;
       }
 
       .main-col {
-        gap: 10px;
+        gap: 9px;
       }
 
       .exp-list {
-        gap: 7px;
+        gap: 6px;
       }
 
-      .exp-bullets {
-        font-size: 7.4pt;
-        line-height: 1.28;
-      }
-
+      .exp-bullets,
+      .classic-list,
       .rail-block-text,
-      .rail-list,
       .rail-contact,
+      .classic-contact,
       .demo-box {
-        font-size: 7.3pt;
-        line-height: 1.32;
+        font-size: 7.2pt;
+        line-height: 1.26;
       }
     }
   </style>
@@ -418,6 +577,21 @@
         </svg>
         <span id="backText">CV interactif</span>
       </a>
+
+      <label class="layout-switch" for="layoutToggle">
+        <span class="switch-label active" id="labelClassic">Classique (sans photo)</span>
+        <input
+          type="checkbox"
+          id="layoutToggle"
+          class="switch-input"
+          role="switch"
+          aria-checked="false"
+        >
+        <span class="switch-track" aria-hidden="true">
+          <span class="switch-thumb"></span>
+        </span>
+        <span class="switch-label" id="labelPhoto">2 colonnes (avec photo)</span>
+      </label>
     </div>
 
     <div class="toolbar-right">
@@ -432,116 +606,129 @@
 </div>
 
 <div class="sheet">
-  <!-- Left Column (PDF-style rail) -->
-  <aside class="rail">
-    <div>
-      <div class="rail-photo-wrap">
-        <img
-          class="rail-photo"
-          src="photo.png"
-          alt="Grégoire Baumann"
-          onerror="this.style.display='none'; document.getElementById('railFallback').style.display='flex';"
-        >
-        <div id="railFallback" class="rail-photo-fallback" style="display:none;">GB</div>
+  <!-- CLASSIC 1-COLUMN NO-PHOTO LAYOUT (DEFAULT) -->
+  <div id="classicView" class="classic-layout">
+    <header class="classic-header">
+      <h1 id="cHeaderName">Grégoire Baumann</h1>
+      <p class="classic-role" id="cHeaderTitle"></p>
+      <p class="classic-degree" id="cHeaderDegree"></p>
+      <div class="classic-contact">
+        <div>
+          <span id="cContactLocation"></span> ·
+          <a href="tel:+33614476627" id="cContactPhone"></a> ·
+          <a href="mailto:gregoirebaumann94@gmail.com" id="cContactEmail"></a>
+        </div>
+        <div>
+          <a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="cContactLinkedin"></a> ·
+          <a href="https://github.com/Gwagwa94" target="_blank" rel="noopener noreferrer" id="cContactGithub"></a> ·
+          <strong id="cContactDriving"></strong>
+        </div>
       </div>
-      <h1 class="rail-name" id="headerName">Grégoire Baumann</h1>
-      <p class="rail-title" id="headerTitle"></p>
+    </header>
 
-      <ul class="rail-contact">
-        <li><a href="tel:+33614476627" id="contactPhone"></a></li>
-        <li><a href="mailto:gregoirebaumann94@gmail.com" id="contactEmail"></a></li>
-        <li><a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="contactLinkedin"></a></li>
-        <li><a href="https://github.com/Gwagwa94" target="_blank" rel="noopener noreferrer" id="contactGithub"></a></li>
-        <li id="contactLocation"></li>
-        <li style="font-weight:600;" id="contactDriving"></li>
-      </ul>
-    </div>
-
-    <div>
-      <h2 class="rail-section-title" id="skillsTitle"></h2>
-      <p class="rail-block-text" id="skillsSummary"></p>
-    </div>
-
-    <div>
-      <h2 class="rail-section-title" id="languagesTitle"></h2>
-      <ul class="rail-list" id="languagesList"></ul>
-    </div>
-
-    <div>
-      <h2 class="rail-section-title" id="hobbiesTitle"></h2>
-      <ul class="rail-list" id="hobbiesList"></ul>
-    </div>
-  </aside>
-
-  <!-- Right Column (Experience, CesiumJS Demo, Education) -->
-  <main class="main-col">
     <section>
-      <h2 class="main-section-title" id="experienceTitle"></h2>
-      <div class="exp-list" id="experienceContent"></div>
+      <h2 class="section-title-bar" id="cSkillsTitle"></h2>
+      <div class="classic-skills-grid" id="cSkillsGrid"></div>
     </section>
 
     <section>
-      <h2 class="main-section-title" id="demoSectionTitle"></h2>
+      <h2 class="section-title-bar" id="cExperienceTitle"></h2>
+      <div class="exp-list" id="cExperienceContent"></div>
+    </section>
+
+    <section>
+      <h2 class="section-title-bar" id="cDemoSectionTitle"></h2>
       <div class="demo-box">
-        <strong id="demoBadge"></strong> —
-        <span id="demoDesc"></span>
-        <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="demoUrlText">flight.gregoirebaumann.fr</a>
+        <strong id="cDemoBadge"></strong> —
+        <span id="cDemoDesc"></span>
+        <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="cDemoUrl">flight.gregoirebaumann.fr</a>
       </div>
     </section>
 
     <section>
-      <h2 class="main-section-title" id="educationTitle"></h2>
-      <div id="educationContent"></div>
+      <h2 class="section-title-bar" id="cEducationTitle"></h2>
+      <div id="cEducationContent"></div>
     </section>
-  </main>
+
+    <section>
+      <h2 class="section-title-bar" id="cHobbiesTitle"></h2>
+      <ul class="classic-list" id="cHobbiesList"></ul>
+    </section>
+  </div>
+
+  <!-- 2-COLUMN WITH PHOTO LAYOUT -->
+  <div id="photoView" class="photo-layout is-hidden">
+    <aside class="rail">
+      <div>
+        <div class="rail-photo-wrap">
+          <img
+            class="rail-photo"
+            src="photo.png"
+            alt="Grégoire Baumann"
+            onerror="this.style.display='none'; document.getElementById('railFallback').style.display='flex';"
+          >
+          <div id="railFallback" class="rail-photo-fallback" style="display:none;">GB</div>
+        </div>
+        <h1 class="rail-name" id="pHeaderName">Grégoire Baumann</h1>
+        <p class="rail-title" id="pHeaderTitle"></p>
+
+        <ul class="rail-contact">
+          <li><a href="tel:+33614476627" id="pContactPhone"></a></li>
+          <li><a href="mailto:gregoirebaumann94@gmail.com" id="pContactEmail"></a></li>
+          <li><a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="pContactLinkedin"></a></li>
+          <li><a href="https://github.com/Gwagwa94" target="_blank" rel="noopener noreferrer" id="pContactGithub"></a></li>
+          <li id="pContactLocation"></li>
+          <li style="font-weight:600;" id="pContactDriving"></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="section-title-bar" id="pSkillsTitle"></h2>
+        <p class="rail-block-text" id="pSkillsSummary"></p>
+      </div>
+
+      <div>
+        <h2 class="section-title-bar" id="pLanguagesTitle"></h2>
+        <ul class="classic-list" id="pLanguagesList"></ul>
+      </div>
+
+      <div>
+        <h2 class="section-title-bar" id="pHobbiesTitle"></h2>
+        <ul class="classic-list" id="pHobbiesList"></ul>
+      </div>
+    </aside>
+
+    <main class="main-col">
+      <section>
+        <h2 class="section-title-bar" id="pExperienceTitle"></h2>
+        <div class="exp-list" id="pExperienceContent"></div>
+      </section>
+
+      <section>
+        <h2 class="section-title-bar" id="pDemoSectionTitle"></h2>
+        <div class="demo-box">
+          <strong id="pDemoBadge"></strong> —
+          <span id="pDemoDesc"></span>
+          <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="pDemoUrl">flight.gregoirebaumann.fr</a>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title-bar" id="pEducationTitle"></h2>
+        <div id="pEducationContent"></div>
+      </section>
+    </main>
+  </div>
 </div>
 
 <script src="translations.js"></script>
 <script>
-  function renderSheet(lang) {
-    const data = window.translations && window.translations[lang];
-    if (!data) return;
+  let currentLang = "fr";
+  let currentLayout = "classic"; // default: classic 1-column no photo
 
-    document.documentElement.lang = lang;
-    document.getElementById("pageTitle").textContent = `${data.meta.title} (1 page)`;
-    document.getElementById("backLink").href = `index.html?lang=${lang}`;
-    document.getElementById("backText").textContent = data.ui.backToInteractive;
-    document.getElementById("printBtn").textContent = data.ui.printBtn;
-
-    document.getElementById("headerName").textContent = data.header.name;
-    document.getElementById("headerTitle").textContent = data.header.title;
-    document.getElementById("contactPhone").textContent = data.contact.phone;
-    document.getElementById("contactEmail").textContent = data.contact.email;
-    document.getElementById("contactLinkedin").textContent = data.contact.linkedinLabel;
-    document.getElementById("contactGithub").textContent = data.contact.githubLabel;
-    document.getElementById("contactLocation").textContent = data.contact.location;
-    document.getElementById("contactDriving").textContent = data.contact.drivingLicense;
-
-    document.getElementById("skillsTitle").textContent = data.skills.title;
-    document.getElementById("skillsSummary").textContent = data.skills.coreStack.join(", ");
-
-    document.getElementById("languagesTitle").textContent = data.skills.languagesTitle;
-    const langsEl = document.getElementById("languagesList");
-    langsEl.innerHTML = "";
-    data.skills.languages.forEach(item => {
-      const li = document.createElement("li");
-      li.textContent = `${item.name} : ${item.level}`;
-      langsEl.appendChild(li);
-    });
-
-    document.getElementById("hobbiesTitle").textContent = data.hobbies.title;
-    const hobbiesEl = document.getElementById("hobbiesList");
-    hobbiesEl.innerHTML = "";
-    data.hobbies.items.forEach(hobby => {
-      const li = document.createElement("li");
-      li.textContent = hobby;
-      hobbiesEl.appendChild(li);
-    });
-
-    document.getElementById("experienceTitle").textContent = data.experience.title;
-    const expEl = document.getElementById("experienceContent");
-    expEl.innerHTML = "";
-    data.experience.items.forEach(item => {
+  function buildExperienceItems(targetEl, items) {
+    targetEl.innerHTML = "";
+    items.forEach(item => {
       const wrap = document.createElement("article");
       wrap.className = "exp-item";
 
@@ -572,18 +759,13 @@
 
       wrap.appendChild(head);
       wrap.appendChild(ul);
-      expEl.appendChild(wrap);
+      targetEl.appendChild(wrap);
     });
+  }
 
-    document.getElementById("demoSectionTitle").textContent = data.ui.demoSectionTitle;
-    document.getElementById("demoBadge").textContent = data.flightDemo.badge;
-    document.getElementById("demoDesc").textContent = data.flightDemo.description;
-    document.getElementById("demoUrlText").href = data.flightDemo.url;
-
-    document.getElementById("educationTitle").textContent = data.education.title;
-    const eduEl = document.getElementById("educationContent");
-    eduEl.innerHTML = "";
-    data.education.items.forEach(item => {
+  function buildEducationItems(targetEl, items) {
+    targetEl.innerHTML = "";
+    items.forEach(item => {
       const wrap = document.createElement("article");
       wrap.className = "exp-item";
 
@@ -614,8 +796,162 @@
 
       wrap.appendChild(head);
       wrap.appendChild(ul);
-      eduEl.appendChild(wrap);
+      targetEl.appendChild(wrap);
     });
+  }
+
+  function applyLayout(layout) {
+    currentLayout = layout === "photo" ? "photo" : "classic";
+    const isPhoto = currentLayout === "photo";
+
+    document.getElementById("classicView").classList.toggle("is-hidden", isPhoto);
+    document.getElementById("photoView").classList.toggle("is-hidden", !isPhoto);
+
+    const toggle = document.getElementById("layoutToggle");
+    toggle.checked = isPhoto;
+    toggle.setAttribute("aria-checked", String(isPhoto));
+
+    document.getElementById("labelClassic").classList.toggle("active", !isPhoto);
+    document.getElementById("labelPhoto").classList.toggle("active", isPhoto);
+  }
+
+  function renderSheet(lang) {
+    const data = window.translations && window.translations[lang];
+    if (!data) return;
+
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    document.getElementById("pageTitle").textContent = `${data.meta.title} (1 page)`;
+    document.getElementById("backLink").href = `index.html?lang=${lang}`;
+    document.getElementById("backText").textContent = data.ui.backToInteractive;
+    document.getElementById("printBtn").textContent = data.ui.printBtn;
+    document.getElementById("labelClassic").textContent = data.ui.layoutClassic;
+    document.getElementById("labelPhoto").textContent = data.ui.layoutPhoto;
+
+    // --- Classic 1-column no-photo view ---
+    document.getElementById("cHeaderName").textContent = data.header.name;
+    document.getElementById("cHeaderTitle").textContent = data.header.title;
+    document.getElementById("cHeaderDegree").textContent = data.header.degreeShort;
+    document.getElementById("cContactLocation").textContent = data.contact.location;
+    document.getElementById("cContactPhone").textContent = data.contact.phone;
+    document.getElementById("cContactEmail").textContent = data.contact.email;
+    document.getElementById("cContactLinkedin").textContent = data.contact.linkedinLabel;
+    document.getElementById("cContactGithub").textContent = data.contact.githubLabel;
+    document.getElementById("cContactDriving").textContent = data.contact.drivingLicense;
+
+    document.getElementById("cSkillsTitle").textContent = `${data.skills.title} & ${data.skills.languagesTitle}`;
+    const cSkillsGrid = document.getElementById("cSkillsGrid");
+    cSkillsGrid.innerHTML = "";
+    data.skills.groups.slice(0, 2).forEach(group => {
+      const col = document.createElement("div");
+      const h = document.createElement("h3");
+      h.className = "classic-skill-heading";
+      h.textContent = group.title;
+      const ul = document.createElement("ul");
+      ul.className = "classic-list";
+      group.items.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        ul.appendChild(li);
+      });
+      col.appendChild(h);
+      col.appendChild(ul);
+      cSkillsGrid.appendChild(col);
+    });
+
+    // 3rd column: Embedded/Tools + Languages
+    const col3 = document.createElement("div");
+    const g3 = data.skills.groups[2];
+    if (g3) {
+      const h3 = document.createElement("h3");
+      h3.className = "classic-skill-heading";
+      h3.textContent = g3.title;
+      const ul3 = document.createElement("ul");
+      ul3.className = "classic-list";
+      g3.items.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        ul3.appendChild(li);
+      });
+      col3.appendChild(h3);
+      col3.appendChild(ul3);
+    }
+    const hLang = document.createElement("h3");
+    hLang.className = "classic-skill-heading";
+    hLang.style.marginTop = "7px";
+    hLang.textContent = data.skills.languagesTitle;
+    const ulLang = document.createElement("ul");
+    ulLang.className = "classic-list";
+    data.skills.languages.forEach(item => {
+      const li = document.createElement("li");
+      li.textContent = `${item.name} : ${item.level}`;
+      ulLang.appendChild(li);
+    });
+    col3.appendChild(hLang);
+    col3.appendChild(ulLang);
+    cSkillsGrid.appendChild(col3);
+
+    document.getElementById("cExperienceTitle").textContent = data.experience.title;
+    buildExperienceItems(document.getElementById("cExperienceContent"), data.experience.items);
+
+    document.getElementById("cDemoSectionTitle").textContent = data.ui.demoSectionTitle;
+    document.getElementById("cDemoBadge").textContent = data.flightDemo.badge;
+    document.getElementById("cDemoDesc").textContent = data.flightDemo.description;
+    document.getElementById("cDemoUrl").href = data.flightDemo.url;
+
+    document.getElementById("cEducationTitle").textContent = data.education.title;
+    buildEducationItems(document.getElementById("cEducationContent"), data.education.items);
+
+    document.getElementById("cHobbiesTitle").textContent = data.hobbies.title;
+    const cHobbies = document.getElementById("cHobbiesList");
+    cHobbies.innerHTML = "";
+    data.hobbies.items.forEach(hobby => {
+      const li = document.createElement("li");
+      li.textContent = hobby;
+      cHobbies.appendChild(li);
+    });
+
+    // --- 2-column with photo view ---
+    document.getElementById("pHeaderName").textContent = data.header.name;
+    document.getElementById("pHeaderTitle").textContent = data.header.title;
+    document.getElementById("pContactPhone").textContent = data.contact.phone;
+    document.getElementById("pContactEmail").textContent = data.contact.email;
+    document.getElementById("pContactLinkedin").textContent = data.contact.linkedinLabel;
+    document.getElementById("pContactGithub").textContent = data.contact.githubLabel;
+    document.getElementById("pContactLocation").textContent = data.contact.location;
+    document.getElementById("pContactDriving").textContent = data.contact.drivingLicense;
+
+    document.getElementById("pSkillsTitle").textContent = data.skills.title;
+    document.getElementById("pSkillsSummary").textContent = data.skills.coreStack.join(", ");
+
+    document.getElementById("pLanguagesTitle").textContent = data.skills.languagesTitle;
+    const pLangs = document.getElementById("pLanguagesList");
+    pLangs.innerHTML = "";
+    data.skills.languages.forEach(item => {
+      const li = document.createElement("li");
+      li.textContent = `${item.name} : ${item.level}`;
+      pLangs.appendChild(li);
+    });
+
+    document.getElementById("pHobbiesTitle").textContent = data.hobbies.title;
+    const pHobbies = document.getElementById("pHobbiesList");
+    pHobbies.innerHTML = "";
+    data.hobbies.items.forEach(hobby => {
+      const li = document.createElement("li");
+      li.textContent = hobby;
+      pHobbies.appendChild(li);
+    });
+
+    document.getElementById("pExperienceTitle").textContent = data.experience.title;
+    buildExperienceItems(document.getElementById("pExperienceContent"), data.experience.items);
+
+    document.getElementById("pDemoSectionTitle").textContent = data.ui.demoSectionTitle;
+    document.getElementById("pDemoBadge").textContent = data.flightDemo.badge;
+    document.getElementById("pDemoDesc").textContent = data.flightDemo.description;
+    document.getElementById("pDemoUrl").href = data.flightDemo.url;
+
+    document.getElementById("pEducationTitle").textContent = data.education.title;
+    buildEducationItems(document.getElementById("pEducationContent"), data.education.items);
 
     document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.remove("active"));
     const activeBtn = document.getElementById(`lang-${lang}`);
@@ -630,11 +966,26 @@
     renderSheet(normalized);
   }
 
+  function setLayout(layout) {
+    const normalized = layout === "photo" ? "photo" : "classic";
+    const url = new URL(window.location.href);
+    url.searchParams.set("layout", normalized);
+    window.history.pushState({}, "", url);
+    applyLayout(normalized);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     const params = new URLSearchParams(window.location.search);
     const rawLang = params.get("lang") || "fr";
     const initialLang = ["fr", "en", "es"].includes(rawLang) ? rawLang : "fr";
+    const initialLayout = params.get("layout") === "photo" ? "photo" : "classic";
+
     renderSheet(initialLang);
+    applyLayout(initialLayout);
+
+    document.getElementById("layoutToggle").addEventListener("change", e => {
+      setLayout(e.target.checked ? "photo" : "classic");
+    });
   });
 </script>
 </body>
