@@ -619,6 +619,7 @@
           <a href="mailto:gregoirebaumann94@gmail.com" id="cContactEmail"></a>
         </div>
         <div>
+          <a href="https://gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="cContactPortfolio"></a> ·
           <a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="cContactLinkedin"></a> ·
           <a href="https://github.com/Gwagwa94" target="_blank" rel="noopener noreferrer" id="cContactGithub"></a> ·
           <strong id="cContactDriving"></strong>
@@ -675,6 +676,7 @@
         <ul class="rail-contact">
           <li><a href="tel:+33614476627" id="pContactPhone"></a></li>
           <li><a href="mailto:gregoirebaumann94@gmail.com" id="pContactEmail"></a></li>
+          <li><a href="https://gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="pContactPortfolio"></a></li>
           <li><a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="pContactLinkedin"></a></li>
           <li><a href="https://github.com/Gwagwa94" target="_blank" rel="noopener noreferrer" id="pContactGithub"></a></li>
           <li id="pContactLocation"></li>
@@ -837,6 +839,7 @@
     document.getElementById("cContactEmail").textContent = data.contact.email;
     document.getElementById("cContactLinkedin").textContent = data.contact.linkedinLabel;
     document.getElementById("cContactGithub").textContent = data.contact.githubLabel;
+    document.getElementById("cContactPortfolio").textContent = data.contact.portfolioLabel;
     document.getElementById("cContactDriving").textContent = data.contact.drivingLicense;
 
     document.getElementById("cSkillsTitle").textContent = `${data.skills.title} & ${data.skills.languagesTitle}`;
@@ -916,6 +919,7 @@
     document.getElementById("pHeaderTitle").textContent = data.header.title;
     document.getElementById("pContactPhone").textContent = data.contact.phone;
     document.getElementById("pContactEmail").textContent = data.contact.email;
+    document.getElementById("pContactPortfolio").textContent = data.contact.portfolioLabel;
     document.getElementById("pContactLinkedin").textContent = data.contact.linkedinLabel;
     document.getElementById("pContactGithub").textContent = data.contact.githubLabel;
     document.getElementById("pContactLocation").textContent = data.contact.location;

@@ -31,6 +31,7 @@ const translations = {
       email: "gregoirebaumann94@gmail.com",
       linkedinLabel: "LinkedIn — Grégoire Baumann",
       githubLabel: "GitHub — Gwagwa94",
+      portfolioLabel: "Portfolio — gregoirebaumann.fr",
       drivingLicense: "Permis B"
     },
     about: {
@@ -241,6 +242,7 @@ const translations = {
       email: "gregoirebaumann94@gmail.com",
       linkedinLabel: "LinkedIn — Grégoire Baumann",
       githubLabel: "GitHub — Gwagwa94",
+      portfolioLabel: "Portfolio — gregoirebaumann.fr",
       drivingLicense: "Driver's license (B)"
     },
     about: {
@@ -452,6 +454,7 @@ const translations = {
       email: "gregoirebaumann94@gmail.com",
       linkedinLabel: "LinkedIn — Grégoire Baumann",
       githubLabel: "GitHub — Gwagwa94",
+      portfolioLabel: "Portfolio — gregoirebaumann.fr",
       drivingLicense: "Permiso de conducir B"
     },
     about: {
