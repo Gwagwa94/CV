@@ -33,7 +33,7 @@
       font-family: var(--font-sans);
       background-color: var(--bg);
       color: var(--ink);
-      line-height: 1.4;
+      line-height: 1.42;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -196,7 +196,7 @@
       color: #ffffff;
     }
 
-    /* A4 Sheet Wrapper (Narrow margins) */
+    /* A4 Sheet Wrapper */
     .sheet {
       max-width: 210mm;
       margin: 18px auto 34px;
@@ -204,24 +204,24 @@
       border: 1px solid #e2e8f0;
       box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
       border-radius: 6px;
-      padding: 8mm 10mm;
+      padding: 9mm 11mm;
     }
 
     .section-title-bar {
-      margin: 0 0 5px;
-      font-size: 0.76rem;
+      margin: 0 0 6px;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       color: var(--accent);
       border-bottom: 1.5px solid var(--accent);
-      padding-bottom: 2px;
+      padding-bottom: 2.5px;
     }
 
     .exp-list {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 7.5px;
     }
 
     .exp-item {
@@ -239,7 +239,7 @@
 
     .exp-title {
       margin: 0;
-      font-size: 0.8rem;
+      font-size: 0.83rem;
       font-weight: 700;
       color: var(--ink);
     }
@@ -252,61 +252,51 @@
 
     .exp-period {
       font-family: var(--font-mono);
-      font-size: 0.66rem;
+      font-size: 0.69rem;
       font-weight: 600;
       color: var(--ink-muted);
       text-transform: uppercase;
       white-space: nowrap;
     }
 
+    .demo-link {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-color: #a7f3d0;
+      text-underline-offset: 2px;
+      white-space: nowrap;
+    }
+
     .exp-bullets {
-      margin: 2px 0 0;
-      padding-left: 15px;
+      margin: 2.5px 0 0;
+      padding-left: 16px;
       display: flex;
       flex-direction: column;
-      gap: 1.5px;
-      font-size: 0.73rem;
-      line-height: 1.32;
+      gap: 2px;
+      font-size: 0.76rem;
+      line-height: 1.35;
       color: var(--ink-sec);
-    }
-
-    .demo-box {
-      border: 1px solid #a7f3d0;
-      background-color: var(--accent-soft);
-      border-radius: 5px;
-      padding: 6px 9px;
-      font-size: 0.73rem;
-      line-height: 1.32;
-      color: var(--ink-sec);
-    }
-
-    .demo-box strong {
-      color: var(--ink);
-    }
-
-    .demo-box a {
-      color: var(--accent);
-      font-family: var(--font-mono);
-      font-weight: 600;
-      text-decoration: underline;
     }
 
     /* ---------- CLASSIC 1-COLUMN NO-PHOTO LAYOUT (DEFAULT, ATS-OPTIMIZED) ---------- */
     .classic-layout {
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 11px;
     }
 
     .classic-header {
       text-align: center;
-      padding-bottom: 6px;
+      padding-bottom: 7px;
       border-bottom: 1px solid #e2e8f0;
     }
 
     .classic-header h1 {
       margin: 0;
-      font-size: 1.6rem;
+      font-size: 1.65rem;
       font-weight: 700;
       letter-spacing: -0.02em;
       color: var(--ink);
@@ -315,22 +305,22 @@
 
     .classic-role {
       margin: 2px 0 0;
-      font-size: 0.9rem;
+      font-size: 0.94rem;
       font-weight: 700;
       color: var(--accent);
     }
 
     .classic-degree {
-      margin: 1px 0 0;
-      font-size: 0.74rem;
+      margin: 2px 0 0;
+      font-size: 0.76rem;
       color: var(--ink-muted);
     }
 
     .classic-contact {
-      margin-top: 5px;
-      font-size: 0.73rem;
+      margin-top: 6px;
+      font-size: 0.75rem;
       color: var(--ink-sec);
-      line-height: 1.42;
+      line-height: 1.48;
     }
 
     .classic-contact a {
@@ -340,13 +330,18 @@
       text-underline-offset: 2px;
     }
 
-    /* Single-row Skills & Languages Table */
+    .sep {
+      margin: 0 5px;
+      color: #94a3b8;
+    }
+
+    /* Borderless Single-Row Skills & Languages Table */
     .skills-table {
       width: 100%;
       border-collapse: collapse;
       table-layout: fixed;
-      font-size: 0.71rem;
-      line-height: 1.32;
+      font-size: 0.74rem;
+      line-height: 1.36;
     }
 
     .skills-table th {
@@ -354,14 +349,14 @@
       color: var(--ink);
       font-weight: 700;
       text-align: left;
-      padding: 2px 12px 2px 0;
+      padding: 2px 12px 3px 0;
       border: none;
-      font-size: 0.71rem;
+      font-size: 0.75rem;
     }
 
     .skills-table td {
       vertical-align: top;
-      padding: 1px 12px 2px 0;
+      padding: 0 12px 2px 0;
       border: none;
       color: var(--ink-sec);
       word-wrap: break-word;
@@ -374,23 +369,23 @@
 
     .classic-list {
       margin: 0;
-      padding-left: 15px;
+      padding-left: 16px;
       display: flex;
       flex-direction: column;
       gap: 2px;
-      font-size: 0.72rem;
-      line-height: 1.32;
+      font-size: 0.74rem;
+      line-height: 1.34;
       color: var(--ink-sec);
     }
 
     .hobbies-compact {
       margin: 0;
-      padding-left: 15px;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 2px 14px;
-      font-size: 0.71rem;
-      line-height: 1.3;
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+      font-size: 0.75rem;
+      line-height: 1.34;
       color: var(--ink-sec);
     }
 
@@ -404,14 +399,14 @@
     .rail {
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 10px;
       border-right: 1px solid #e2e8f0;
       padding-right: 5mm;
     }
 
     .rail-photo-wrap {
-      width: 94px;
-      height: 94px;
+      width: 96px;
+      height: 96px;
       border-radius: 999px;
       overflow: hidden;
       border: 2px solid #cbd5e1;
@@ -440,7 +435,7 @@
 
     .rail-name {
       margin: 0;
-      font-size: 1.28rem;
+      font-size: 1.32rem;
       font-weight: 700;
       line-height: 1.12;
       letter-spacing: -0.02em;
@@ -449,7 +444,7 @@
 
     .rail-title {
       margin: 3px 0 0;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       font-weight: 700;
       color: var(--accent);
     }
@@ -461,7 +456,7 @@
       display: flex;
       flex-direction: column;
       gap: 3px;
-      font-size: 0.71rem;
+      font-size: 0.73rem;
       color: var(--ink-sec);
     }
 
@@ -477,15 +472,15 @@
 
     .rail-block-text {
       margin: 0;
-      font-size: 0.71rem;
-      line-height: 1.36;
+      font-size: 0.73rem;
+      line-height: 1.38;
       color: var(--ink-sec);
     }
 
     .main-col {
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 10px;
       min-width: 0;
     }
 
@@ -515,8 +510,7 @@
       }
 
       .skills-table td {
-        padding: 0 0 6px;
-        margin-bottom: 0;
+        padding: 0 0 8px;
       }
 
       .skills-table td::before {
@@ -525,10 +519,6 @@
         font-weight: 700;
         color: var(--ink);
         margin-bottom: 2px;
-      }
-
-      .hobbies-compact {
-        grid-template-columns: 1fr;
       }
 
       .photo-layout {
@@ -544,11 +534,11 @@
       }
     }
 
-    /* ---------- PRINT A4 STRICT 1 PAGE WITH NARROW MARGINS ---------- */
+    /* ---------- PRINT A4 STRICT 1 PAGE BALANCED PROPORTIONS ---------- */
     @media print {
       @page {
         size: A4 portrait;
-        margin: 0.45cm 0.65cm;
+        margin: 0.7cm 0.9cm;
       }
 
       body {
@@ -572,31 +562,37 @@
       }
 
       .classic-layout {
-        gap: 6px;
+        gap: 10.5px;
       }
 
       .classic-header {
-        padding-bottom: 4px;
+        padding-bottom: 6px;
       }
 
       .classic-header h1 {
-        font-size: 1.45rem;
+        font-size: 18pt;
       }
 
       .classic-role {
-        font-size: 0.86rem;
+        font-size: 10.5pt;
       }
 
       .classic-degree,
       .classic-contact {
-        font-size: 7.1pt;
-        line-height: 1.3;
+        font-size: 8.3pt;
+        line-height: 1.38;
+      }
+
+      .classic-contact a,
+      .rail-contact a,
+      .demo-link {
+        text-decoration: none;
       }
 
       .section-title-bar {
-        font-size: 7.6pt;
-        margin-bottom: 3.5px;
-        padding-bottom: 1.5px;
+        font-size: 9pt;
+        margin-bottom: 5px;
+        padding-bottom: 2.5px;
       }
 
       .skills-table,
@@ -611,17 +607,17 @@
 
       .skills-table {
         width: 100%;
-        font-size: 6.9pt;
-        line-height: 1.24;
+        font-size: 8.2pt;
+        line-height: 1.35;
       }
 
       .skills-table th {
-        font-size: 7pt;
-        padding: 1.5px 10px 1.5px 0;
+        font-size: 8.3pt;
+        padding: 1.5px 10px 2.5px 0;
       }
 
       .skills-table td {
-        padding: 1px 10px 1.5px 0;
+        padding: 0 10px 1.5px 0;
       }
 
       .skills-table th:last-child,
@@ -634,69 +630,63 @@
       }
 
       .exp-list {
-        gap: 4.5px;
+        gap: 7px;
       }
 
       .exp-title {
-        font-size: 7.7pt;
+        font-size: 9pt;
       }
 
-      .exp-period {
-        font-size: 6.5pt;
+      .exp-period,
+      .demo-link {
+        font-size: 7.6pt;
       }
 
       .exp-bullets {
-        font-size: 6.95pt;
-        line-height: 1.22;
-        gap: 1px;
-        margin-top: 1.5px;
-      }
-
-      .demo-box {
-        font-size: 6.95pt;
-        line-height: 1.24;
-        padding: 4.5px 7px;
+        font-size: 8.3pt;
+        line-height: 1.32;
+        gap: 1.5px;
+        margin-top: 2px;
       }
 
       .hobbies-compact {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1.5px 12px;
-        font-size: 6.85pt;
-        line-height: 1.22;
+        font-size: 8.2pt;
+        line-height: 1.32;
+        gap: 2.5px;
       }
 
       .photo-layout {
         grid-template-columns: 30% minmax(0, 1fr);
-        gap: 5.5mm;
+        gap: 6mm;
       }
 
       .rail {
         padding-right: 4.5mm;
-        gap: 6.5px;
+        gap: 9px;
       }
 
       .rail-photo-wrap {
-        width: 82px;
-        height: 82px;
+        width: 90px;
+        height: 90px;
       }
 
       .rail-name {
-        font-size: 1.18rem;
+        font-size: 14.5pt;
       }
 
       .rail-title {
-        font-size: 7.8pt;
+        font-size: 9pt;
       }
 
       .rail-block-text,
       .rail-contact,
       .classic-list {
-        font-size: 6.85pt;
-        line-height: 1.22;
+        font-size: 8pt;
+        line-height: 1.32;
       }
 
       .main-col {
-        gap: 6px;
+        gap: 9.5px;
       }
     }
   </style>
@@ -749,14 +739,14 @@
       <p class="classic-degree" id="cHeaderDegree"></p>
       <div class="classic-contact">
         <div>
-          <span id="cContactLocation"></span> |
-          <a href="tel:+33614476627" id="cContactPhone"></a> |
+          <span id="cContactLocation"></span><span class="sep">|</span>
+          <a href="tel:+33614476627" id="cContactPhone"></a><span class="sep">|</span>
           <a href="mailto:gregoirebaumann94@gmail.com" id="cContactEmail"></a>
         </div>
         <div>
-          <a href="https://gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="cContactPortfolio"></a> |
-          <a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="cContactLinkedin"></a> |
-          <a href="https://github.com/Gwagwa94" target="_blank" rel="noopener noreferrer" id="cContactGithub"></a> |
+          <a href="https://gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="cContactPortfolio"></a><span class="sep">|</span>
+          <a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="cContactLinkedin"></a><span class="sep">|</span>
+          <a href="https://github.com/Gwagwa94" target="_blank" rel="noopener noreferrer" id="cContactGithub"></a><span class="sep">|</span>
           <strong id="cContactDriving"></strong>
         </div>
       </div>
@@ -781,11 +771,18 @@
 
     <section>
       <h2 class="section-title-bar" id="cDemoSectionTitle"></h2>
-      <div class="demo-box">
-        <strong id="cDemoBadge"></strong> —
-        <span id="cDemoDesc"></span>
-        <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="cDemoUrl">flight.gregoirebaumann.fr</a>
-      </div>
+      <article class="exp-item">
+        <div class="exp-head">
+          <h3 class="exp-title">
+            <span id="cDemoEntryTitle" style="font-style:normal; font-weight:700; color:var(--ink);"></span> —
+            <span id="cDemoStack">CesiumJS, TypeScript, React</span>
+          </h3>
+          <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" class="demo-link" id="cDemoUrl">flight.gregoirebaumann.fr</a>
+        </div>
+        <ul class="exp-bullets">
+          <li id="cDemoDesc"></li>
+        </ul>
+      </article>
     </section>
 
     <section>
@@ -850,11 +847,18 @@
 
       <section>
         <h2 class="section-title-bar" id="pDemoSectionTitle"></h2>
-        <div class="demo-box">
-          <strong id="pDemoBadge"></strong> —
-          <span id="pDemoDesc"></span>
-          <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="pDemoUrl">flight.gregoirebaumann.fr</a>
-        </div>
+        <article class="exp-item">
+          <div class="exp-head">
+            <h3 class="exp-title">
+              <span id="pDemoEntryTitle" style="font-style:normal; font-weight:700; color:var(--ink);"></span> —
+              <span id="pDemoStack">CesiumJS, TypeScript, React</span>
+            </h3>
+            <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" class="demo-link" id="pDemoUrl">flight.gregoirebaumann.fr</a>
+          </div>
+          <ul class="exp-bullets">
+            <li id="pDemoDesc"></li>
+          </ul>
+        </article>
       </section>
 
       <section>
@@ -869,6 +873,28 @@
 <script>
   let currentLang = "fr";
   let currentLayout = "classic";
+
+  const DEMO_COPY = {
+    fr: {
+      title: "Flight — Visualisation 3D Géospatiale",
+      desc: "Application interactive de rendu cartographique 3D et suivi de trajectoires de vols directement dans le navigateur."
+    },
+    en: {
+      title: "Flight — 3D Geospatial Visualization",
+      desc: "Interactive 3D cartographic rendering and real-time flight trajectory tracking directly in the browser."
+    },
+    es: {
+      title: "Flight — Visualización 3D Geoespacial",
+      desc: "Aplicación interactiva de renderizado cartográfico 3D y seguimiento de trayectorias de vuelo directamente en el navegador."
+    }
+  };
+
+  function compactLangLevel(level) {
+    return level
+      .replace(/^Courant professionnel\s*·\s*/i, "")
+      .replace(/^Professional fluency\s*·\s*/i, "")
+      .replace(/^Fluidez profesional\s*·\s*/i, "");
+  }
 
   function buildExperienceItems(targetEl, items) {
     targetEl.innerHTML = "";
@@ -973,6 +999,8 @@
     document.getElementById("labelClassic").textContent = data.ui.layoutClassic;
     document.getElementById("labelPhoto").textContent = data.ui.layoutPhoto;
 
+    const demoCopy = DEMO_COPY[lang] || DEMO_COPY.fr;
+
     // --- Classic 1-column no-photo view ---
     document.getElementById("cHeaderName").textContent = data.header.name;
     document.getElementById("cHeaderTitle").textContent = data.header.title;
@@ -985,7 +1013,7 @@
     document.getElementById("cContactGithub").textContent = data.contact.githubLabel;
     document.getElementById("cContactDriving").textContent = data.contact.drivingLicense;
 
-    // Single-row Skills & Languages Table
+    // Single-row borderless Skills & Languages Table
     document.getElementById("cSkillsTitle").textContent = `${data.skills.title} & ${data.skills.languagesTitle}`;
     const cHead = document.getElementById("cSkillsHead");
     const cRow = document.getElementById("cSkillsRow");
@@ -1013,7 +1041,7 @@
     tdLang.setAttribute("data-label", data.skills.languagesTitle);
     data.skills.languages.forEach(l => {
       const line = document.createElement("div");
-      line.textContent = `${l.name} (${l.level})`;
+      line.textContent = `${l.name} : ${compactLangLevel(l.level)}`;
       tdLang.appendChild(line);
     });
     cRow.appendChild(tdLang);
@@ -1022,8 +1050,8 @@
     buildExperienceItems(document.getElementById("cExperienceContent"), data.experience.items);
 
     document.getElementById("cDemoSectionTitle").textContent = data.ui.demoSectionTitle;
-    document.getElementById("cDemoBadge").textContent = data.flightDemo.badge;
-    document.getElementById("cDemoDesc").textContent = data.flightDemo.description;
+    document.getElementById("cDemoEntryTitle").textContent = demoCopy.title;
+    document.getElementById("cDemoDesc").textContent = demoCopy.desc;
     document.getElementById("cDemoUrl").href = data.flightDemo.url;
 
     document.getElementById("cEducationTitle").textContent = data.education.title;
@@ -1057,7 +1085,7 @@
     pLangs.innerHTML = "";
     data.skills.languages.forEach(item => {
       const li = document.createElement("li");
-      li.textContent = `${item.name} : ${item.level}`;
+      li.textContent = `${item.name} : ${compactLangLevel(item.level)}`;
       pLangs.appendChild(li);
     });
 
@@ -1074,8 +1102,8 @@
     buildExperienceItems(document.getElementById("pExperienceContent"), data.experience.items);
 
     document.getElementById("pDemoSectionTitle").textContent = data.ui.demoSectionTitle;
-    document.getElementById("pDemoBadge").textContent = data.flightDemo.badge;
-    document.getElementById("pDemoDesc").textContent = data.flightDemo.description;
+    document.getElementById("pDemoEntryTitle").textContent = demoCopy.title;
+    document.getElementById("pDemoDesc").textContent = demoCopy.desc;
     document.getElementById("pDemoUrl").href = data.flightDemo.url;
 
     document.getElementById("pEducationTitle").textContent = data.education.title;
