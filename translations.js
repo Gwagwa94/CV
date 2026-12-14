@@ -17,7 +17,7 @@ const translations = {
       linkedin: "LinkedIn: Grégoire Baumann",
       drivingLicense: "Permis B",
       onlineCV: "gwagwa94.github.io/CV",
-      portfolio: "gregoirebaumann.fr"
+      flightDemo: "Projet démo CesiumJS : flight.gregoirebaumann.fr"
     },
     nav: {
       about: "À Propos",
@@ -199,7 +199,7 @@ const translations = {
       linkedin: "LinkedIn: Grégoire Baumann",
       drivingLicense: "Driver's License (Category B)",
       onlineCV: "gwagwa94.github.io/CV",
-      portfolio: "gregoirebaumann.fr"
+      flightDemo: "CesiumJS demo project: flight.gregoirebaumann.fr"
     },
     nav: {
       about: "About",
@@ -382,7 +382,7 @@ const translations = {
       linkedin: "LinkedIn: Grégoire Baumann",
       drivingLicense: "Permiso de conducir B",
       onlineCV: "gwagwa94.github.io/CV",
-      portfolio: "gregoirebaumann.fr"
+      flightDemo: "Proyecto demo CesiumJS: flight.gregoirebaumann.fr"
     },
     nav: {
       about: "Acerca de",
