@@ -1,409 +1,641 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="pageTitle">CV Grégoire Baumann</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f4f7f6;
-            color: #333;
-            line-height: 1.5;
-        }
-        .container {
-            max-width: 21cm;
-            margin: 1.5cm auto;
-            background-color: #ffffff;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-            border-radius: 12px;
-            padding: 2cm;
-            box-sizing: border-box;
-            position: relative;
-        }
-        h1, h2, h3 {
-            color: #1e293b;
-            font-weight: 600;
-        }
-        h1 {
-            font-size: 2.2rem;
-            font-weight: 700;
-            margin-bottom: 0.25rem;
-            color: #0f172a;
-        }
-        h2 {
-            font-size: 1.15rem;
-            margin-top: 1.25rem;
-            margin-bottom: 0.6rem;
-            border-bottom: 2px solid #047857;
-            padding-bottom: 0.25rem;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-        }
-        h3 {
-            font-size: 1rem;
-            font-weight: 600;
-            margin-top: 0.65rem;
-            margin-bottom: 0.25rem;
-        }
-        .section-content {
-            margin-bottom: 1.1rem;
-        }
-        .experience-item, .education-item {
-            margin-bottom: 0.75rem;
-        }
-        .experience-item:last-child, .education-item:last-child {
-            margin-bottom: 0;
-        }
-        .skill-category {
-            font-weight: 600;
-            color: #047857;
-        }
-        .contact-info a {
-            color: #047857;
-            text-decoration: none;
-        }
-        .contact-info a:hover {
-            text-decoration: underline;
-        }
-        .back-button {
-            position: absolute;
-            top: 20px;
-            left: 20px;
-            background-color: #334155;
-            color: white;
-            padding: 6px 12px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-size: 0.85rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            transition: background-color 0.2s;
-        }
-        .back-button:hover {
-            background-color: #1e293b;
-        }
-        .lang-switcher {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            display: flex;
-            gap: 8px;
-            z-index: 10;
-        }
-        .lang-switcher button {
-            background-color: #047857;
-            color: white;
-            padding: 6px 10px;
-            border-radius: 6px;
-            border: none;
-            cursor: pointer;
-            font-size: 0.82rem;
-            transition: background-color 0.2s;
-        }
-        .lang-switcher button:hover {
-            background-color: #065f46;
-        }
-        .lang-switcher button.active {
-            background-color: #0f172a;
-            font-weight: 700;
-        }
-        .print-button {
-            background-color: #0f172a !important;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">CV Grégoire Baumann — Version 1 page</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #eef2f1;
+      --paper: #ffffff;
+      --ink: #0f172a;
+      --ink-sec: #334155;
+      --ink-muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #047857;
+      --accent-soft: #ecfdf5;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
 
-        @media print {
-            @page {
-                size: A4;
-                margin: 0.7cm;
-            }
-            body {
-                background-color: #ffffff;
-                margin: 0;
-                padding: 0;
-                font-size: 7.4pt;
-                line-height: 1.18;
-            }
-            .container {
-                width: 100%;
-                max-width: 100%;
-                margin: 0;
-                box-shadow: none;
-                border-radius: 0;
-                padding: 0;
-            }
-            h1 {
-                font-size: 1.45rem;
-                margin-bottom: 0.05rem;
-            }
-            header p {
-                font-size: 8pt !important;
-                line-height: 1.2 !important;
-            }
-            h2 {
-                font-size: 8.8pt;
-                margin-top: 0.45rem;
-                margin-bottom: 0.2rem;
-                padding-bottom: 0.08rem;
-            }
-            h3 {
-                font-size: 7.8pt;
-                margin-top: 0.25rem;
-                margin-bottom: 0.05rem;
-            }
-            .section-content {
-                margin-bottom: 0.4rem;
-            }
-            .experience-item, .education-item {
-                margin-bottom: 0.25rem;
-                page-break-inside: avoid;
-            }
-            .contact-info {
-                margin-bottom: 0.35rem !important;
-                font-size: 7pt !important;
-            }
-            .grid {
-                display: grid;
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-                gap: 0.35rem !important;
-            }
-            ul li {
-                font-size: 7pt !important;
-                line-height: 1.15 !important;
-            }
-            .mb-6 { margin-bottom: 0.3rem !important; }
-            .mb-5 { margin-bottom: 0.25rem !important; }
-            .back-button, .lang-switcher {
-                display: none !important;
-            }
-        }
-    </style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Separate utility bar above the A4 sheet (hidden when printing) */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background-color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .toolbar-inner {
+      max-width: 210mm;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .toolbar-left,
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      border: 1px solid #cbd5e1;
+      background-color: #ffffff;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .tool-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .tool-btn-primary {
+      background-color: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .tool-btn-primary:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      background-color: #f8faf9;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    /* A4 Sheet */
+    .sheet {
+      max-width: 210mm;
+      margin: 22px auto 40px;
+      background-color: var(--paper);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      border-radius: 8px;
+      padding: 13mm 14mm;
+      display: grid;
+      grid-template-columns: 31% minmax(0, 1fr);
+      gap: 9mm;
+    }
+
+    /* Left Rail */
+    .rail {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border-right: 1px solid var(--border);
+      padding-right: 7mm;
+    }
+
+    .rail-photo-wrap {
+      width: 112px;
+      height: 112px;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 2px solid #cbd5e1;
+      margin: 0 auto 4px;
+    }
+
+    .rail-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .rail-photo-fallback {
+      width: 100%;
+      height: 100%;
+      background-color: var(--ink);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .rail-name {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .rail-title {
+      margin: 4px 0 0;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .rail-contact {
+      margin: 8px 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.74rem;
+      color: var(--ink-sec);
+    }
+
+    .rail-contact a {
+      color: var(--ink-sec);
+      text-decoration: underline;
+      text-decoration-color: #cbd5e1;
+      text-underline-offset: 2px;
+    }
+
+    .rail-contact a:hover {
+      color: var(--accent);
+    }
+
+    .rail-section-title,
+    .main-section-title {
+      margin: 0 0 7px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 3px;
+    }
+
+    .rail-block-text {
+      margin: 0;
+      font-size: 0.74rem;
+      line-height: 1.45;
+      color: var(--ink-sec);
+    }
+
+    .rail-list {
+      margin: 0;
+      padding-left: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.73rem;
+      line-height: 1.4;
+      color: var(--ink-sec);
+    }
+
+    /* Right Main Column */
+    .main-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .exp-item {
+      page-break-inside: avoid;
+    }
+
+    .exp-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 10px;
+    }
+
+    .exp-title {
+      margin: 0;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .exp-title span {
+      font-weight: 500;
+      font-style: italic;
+      color: var(--ink-sec);
+    }
+
+    .exp-period {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .exp-bullets {
+      margin: 3px 0 0;
+      padding-left: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.74rem;
+      line-height: 1.38;
+      color: var(--ink-sec);
+    }
+
+    .demo-box {
+      border: 1px solid #a7f3d0;
+      background-color: var(--accent-soft);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 0.74rem;
+      color: var(--ink-sec);
+    }
+
+    .demo-box strong {
+      color: var(--ink);
+    }
+
+    .demo-box a {
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 780px) {
+      .sheet {
+        margin: 12px 10px 28px;
+        padding: 18px 16px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .rail {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding-right: 0;
+        padding-bottom: 16px;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 0.65cm;
+      }
+
+      body {
+        background-color: #ffffff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .sheet {
+        max-width: 100%;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+        border-radius: 0;
+        grid-template-columns: 31% minmax(0, 1fr);
+        gap: 7mm;
+      }
+
+      .rail {
+        padding-right: 5mm;
+        gap: 10px;
+      }
+
+      .rail-photo-wrap {
+        width: 96px;
+        height: 96px;
+      }
+
+      .rail-name {
+        font-size: 1.3rem;
+      }
+
+      .main-col {
+        gap: 10px;
+      }
+
+      .exp-list {
+        gap: 7px;
+      }
+
+      .exp-bullets {
+        font-size: 7.4pt;
+        line-height: 1.28;
+      }
+
+      .rail-block-text,
+      .rail-list,
+      .rail-contact,
+      .demo-box {
+        font-size: 7.3pt;
+        line-height: 1.32;
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="container rounded-xl">
-    <a href="index.html" class="back-button" id="backButtonLink">
-        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
-            <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
-        </svg>
-        <span id="backButtonText">Retour</span>
-    </a>
 
-    <div class="lang-switcher">
-        <button id="lang-fr" onclick="setLanguage('fr')">FR</button>
-        <button id="lang-en" onclick="setLanguage('en')">EN</button>
-        <button id="lang-es" onclick="setLanguage('es')">ES</button>
-        <button id="printBtn" class="print-button" onclick="window.print()">PDF</button>
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="toolbar-left">
+      <a href="index.html?lang=fr" class="tool-btn" id="backLink">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
+        <span id="backText">CV interactif</span>
+      </a>
     </div>
 
-    <!-- Header Section -->
-    <header class="text-center mb-5 pt-4">
-        <h1 id="headerName"></h1>
-        <p class="text-base font-semibold text-emerald-700" id="headerTitle"></p>
-        <p class="text-sm text-slate-600" id="headerSchoolInfo"></p>
-        <p class="text-xs text-slate-500" id="headerProgramInfo"></p>
-    </header>
-
-    <!-- Contact Information -->
-    <section class="mb-5 contact-info text-center text-xs text-slate-600">
-        <p>
-            <span id="contactLocation"></span> ·
-            <a href="tel:+33614476627" id="contactPhoneFr"></a> ·
-            <a href="mailto:gregoirebaumann94@gmail.com" id="contactEmail"></a>
-        </p>
-        <p class="mt-1">
-            <a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="contactLinkedin"></a> ·
-            <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="contactFlightDemo"></a> ·
-            <span id="contactDrivingLicense"></span>
-        </p>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section-content">
-        <h2 id="skillsTitle"></h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
-            <div>
-                <h3 class="skill-category" id="progLangTitle"></h3>
-                <ul class="list-disc list-inside" id="progLangList"></ul>
-            </div>
-            <div>
-                <h3 class="skill-category" id="embeddedSystemsTitle"></h3>
-                <ul class="list-disc list-inside" id="embeddedSystemsList"></ul>
-                <h3 class="skill-category mt-3" id="toolsTechTitle"></h3>
-                <ul class="list-disc list-inside" id="toolsTechList"></ul>
-            </div>
-            <div>
-                <h3 class="skill-category" id="conceptsMethodsTitle"></h3>
-                <ul class="list-disc list-inside" id="conceptsMethodsList"></ul>
-                <h3 class="skill-category mt-3" id="languagesTitle"></h3>
-                <ul class="list-disc list-inside" id="languagesList"></ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="section-content">
-        <h2 id="experienceTitle"></h2>
-        <div id="experienceContent"></div>
-    </section>
-
-    <!-- Education Section -->
-    <section class="section-content">
-        <h2 id="educationTitle"></h2>
-        <div id="educationContent"></div>
-    </section>
-
-    <!-- Hobbies Section -->
-    <section class="section-content">
-        <h2 id="hobbiesTitle"></h2>
-        <ul class="list-disc list-inside text-xs space-y-0.5" id="hobbiesList"></ul>
-    </section>
+    <div class="toolbar-right">
+      <div class="lang-group" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" id="lang-fr" onclick="setLanguage('fr')">FR</button>
+        <button type="button" class="lang-btn" id="lang-en" onclick="setLanguage('en')">EN</button>
+        <button type="button" class="lang-btn" id="lang-es" onclick="setLanguage('es')">ES</button>
+      </div>
+      <button type="button" class="tool-btn tool-btn-primary" onclick="window.print()" id="printBtn">Imprimer / PDF</button>
+    </div>
+  </div>
 </div>
 
+<div class="sheet">
+  <!-- Left Column (PDF-style rail) -->
+  <aside class="rail">
+    <div>
+      <div class="rail-photo-wrap">
+        <img
+          class="rail-photo"
+          src="photo.png"
+          alt="Grégoire Baumann"
+          onerror="this.style.display='none'; document.getElementById('railFallback').style.display='flex';"
+        >
+        <div id="railFallback" class="rail-photo-fallback" style="display:none;">GB</div>
+      </div>
+      <h1 class="rail-name" id="headerName">Grégoire Baumann</h1>
+      <p class="rail-title" id="headerTitle"></p>
+
+      <ul class="rail-contact">
+        <li><a href="tel:+33614476627" id="contactPhone"></a></li>
+        <li><a href="mailto:gregoirebaumann94@gmail.com" id="contactEmail"></a></li>
+        <li><a href="https://www.linkedin.com/in/gregoire-baumann/" target="_blank" rel="noopener noreferrer" id="contactLinkedin"></a></li>
+        <li><a href="https://github.com/Gwagwa94" target="_blank" rel="noopener noreferrer" id="contactGithub"></a></li>
+        <li id="contactLocation"></li>
+        <li style="font-weight:600;" id="contactDriving"></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="rail-section-title" id="skillsTitle"></h2>
+      <p class="rail-block-text" id="skillsSummary"></p>
+    </div>
+
+    <div>
+      <h2 class="rail-section-title" id="languagesTitle"></h2>
+      <ul class="rail-list" id="languagesList"></ul>
+    </div>
+
+    <div>
+      <h2 class="rail-section-title" id="hobbiesTitle"></h2>
+      <ul class="rail-list" id="hobbiesList"></ul>
+    </div>
+  </aside>
+
+  <!-- Right Column (Experience, CesiumJS Demo, Education) -->
+  <main class="main-col">
+    <section>
+      <h2 class="main-section-title" id="experienceTitle"></h2>
+      <div class="exp-list" id="experienceContent"></div>
+    </section>
+
+    <section>
+      <h2 class="main-section-title" id="demoSectionTitle"></h2>
+      <div class="demo-box">
+        <strong id="demoBadge"></strong> —
+        <span id="demoDesc"></span>
+        <a href="https://flight.gregoirebaumann.fr" target="_blank" rel="noopener noreferrer" id="demoUrlText">flight.gregoirebaumann.fr</a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="main-section-title" id="educationTitle"></h2>
+      <div id="educationContent"></div>
+    </section>
+  </main>
+</div>
+
+<script src="translations.js"></script>
 <script>
-    function renderContent(lang) {
-        const currentLang = window.translations && window.translations[lang];
-        if (!currentLang) {
-            console.error("Language not found:", lang);
-            return;
-        }
+  function renderSheet(lang) {
+    const data = window.translations && window.translations[lang];
+    if (!data) return;
 
-        document.documentElement.lang = lang;
-        document.getElementById('pageTitle').textContent = `CV Grégoire Baumann - ${lang.toUpperCase()}`;
+    document.documentElement.lang = lang;
+    document.getElementById("pageTitle").textContent = `${data.meta.title} (1 page)`;
+    document.getElementById("backLink").href = `index.html?lang=${lang}`;
+    document.getElementById("backText").textContent = data.ui.backToInteractive;
+    document.getElementById("printBtn").textContent = data.ui.printBtn;
 
-        document.getElementById('backButtonText').textContent = currentLang.backButton;
-        document.getElementById('backButtonLink').href = `index.html?lang=${lang}`;
-        document.getElementById('printBtn').textContent = currentLang.printButton || 'PDF';
+    document.getElementById("headerName").textContent = data.header.name;
+    document.getElementById("headerTitle").textContent = data.header.title;
+    document.getElementById("contactPhone").textContent = data.contact.phone;
+    document.getElementById("contactEmail").textContent = data.contact.email;
+    document.getElementById("contactLinkedin").textContent = data.contact.linkedinLabel;
+    document.getElementById("contactGithub").textContent = data.contact.githubLabel;
+    document.getElementById("contactLocation").textContent = data.contact.location;
+    document.getElementById("contactDriving").textContent = data.contact.drivingLicense;
 
-        document.getElementById('headerName').textContent = currentLang.header.name;
-        document.getElementById('headerTitle').textContent = currentLang.header.title;
-        document.getElementById('headerSchoolInfo').textContent = currentLang.header.schoolInfo;
-        document.getElementById('headerProgramInfo').textContent = currentLang.header.programInfo;
+    document.getElementById("skillsTitle").textContent = data.skills.title;
+    document.getElementById("skillsSummary").textContent = data.skills.coreStack.join(", ");
 
-        document.getElementById('contactLocation').textContent = currentLang.contact.location;
-        document.getElementById('contactPhoneFr').textContent = currentLang.contact.phoneFr;
-        document.getElementById('contactEmail').textContent = currentLang.contact.email;
-        document.getElementById('contactLinkedin').textContent = currentLang.contact.linkedin;
-        document.getElementById('contactFlightDemo').textContent = currentLang.contact.flightDemo;
-        document.getElementById('contactDrivingLicense').textContent = currentLang.contact.drivingLicense;
-
-        document.getElementById('skillsTitle').textContent = currentLang.skills.title;
-        document.getElementById('progLangTitle').textContent = currentLang.skills.programmingLanguages.title;
-        renderList('progLangList', currentLang.skills.programmingLanguages.items);
-
-        document.getElementById('embeddedSystemsTitle').textContent = currentLang.skills.embeddedSystems.title;
-        renderList('embeddedSystemsList', currentLang.skills.embeddedSystems.items);
-
-        document.getElementById('toolsTechTitle').textContent = currentLang.skills.toolsTech.title;
-        renderList('toolsTechList', currentLang.skills.toolsTech.items);
-
-        document.getElementById('conceptsMethodsTitle').textContent = currentLang.skills.conceptsMethods.title;
-        renderList('conceptsMethodsList', currentLang.skills.conceptsMethods.items);
-
-        document.getElementById('languagesTitle').textContent = currentLang.skills.languages.title;
-        renderList('languagesList', currentLang.skills.languages.items);
-
-        document.getElementById('experienceTitle').textContent = currentLang.experience.title;
-        const experienceContent = document.getElementById('experienceContent');
-        experienceContent.innerHTML = '';
-        currentLang.experience.items.forEach(item => {
-            const div = document.createElement('div');
-            div.className = 'experience-item';
-
-            const heading = document.createElement('h3');
-            heading.className = 'font-semibold text-slate-900';
-            heading.textContent = `${item.company} — ${item.role}`;
-
-            const period = document.createElement('p');
-            period.className = 'text-slate-500 text-xs uppercase tracking-wide';
-            period.textContent = item.period;
-
-            const ul = document.createElement('ul');
-            ul.className = 'list-disc list-inside ml-2 text-xs text-slate-700';
-            item.description.forEach(desc => {
-                const li = document.createElement('li');
-                li.textContent = desc;
-                ul.appendChild(li);
-            });
-
-            div.appendChild(heading);
-            div.appendChild(period);
-            div.appendChild(ul);
-            experienceContent.appendChild(div);
-        });
-
-        document.getElementById('educationTitle').textContent = currentLang.education.title;
-        const educationContent = document.getElementById('educationContent');
-        educationContent.innerHTML = '';
-        currentLang.education.items.forEach(item => {
-            const div = document.createElement('div');
-            div.className = 'education-item';
-
-            const heading = document.createElement('h3');
-            heading.className = 'font-semibold text-slate-900';
-            heading.textContent = `${item.school} — ${item.degree}`;
-
-            const period = document.createElement('p');
-            period.className = 'text-slate-500 text-xs uppercase tracking-wide';
-            period.textContent = item.period;
-
-            const ul = document.createElement('ul');
-            ul.className = 'list-disc list-inside ml-2 text-xs text-slate-700';
-            item.details.forEach(detail => {
-                const li = document.createElement('li');
-                li.textContent = detail;
-                ul.appendChild(li);
-            });
-
-            div.appendChild(heading);
-            div.appendChild(period);
-            div.appendChild(ul);
-            educationContent.appendChild(div);
-        });
-
-        document.getElementById('hobbiesTitle').textContent = currentLang.hobbies.title;
-        renderList('hobbiesList', currentLang.hobbies.items);
-
-        document.querySelectorAll('.lang-switcher button').forEach(button => {
-            button.classList.remove('active');
-        });
-        const activeBtn = document.getElementById(`lang-${lang}`);
-        if (activeBtn) activeBtn.classList.add('active');
-    }
-
-    function renderList(ulId, items) {
-        const ul = document.getElementById(ulId);
-        ul.innerHTML = '';
-        items.forEach(item => {
-            const li = document.createElement('li');
-            li.textContent = item;
-            ul.appendChild(li);
-        });
-    }
-
-    function setLanguage(lang) {
-        const url = new URL(window.location);
-        url.searchParams.set('lang', lang);
-        window.history.pushState({}, '', url);
-        renderContent(lang);
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-        const script = document.createElement('script');
-        script.src = 'translations.js';
-        script.onload = () => {
-            const urlParams = new URLSearchParams(window.location.search);
-            const rawLang = urlParams.get('lang') || 'fr';
-            const lang = ['fr', 'en', 'es'].includes(rawLang) ? rawLang : 'fr';
-            renderContent(lang);
-        };
-        script.onerror = () => {
-            console.error("Failed to load translations.js.");
-        };
-        document.head.appendChild(script);
+    document.getElementById("languagesTitle").textContent = data.skills.languagesTitle;
+    const langsEl = document.getElementById("languagesList");
+    langsEl.innerHTML = "";
+    data.skills.languages.forEach(item => {
+      const li = document.createElement("li");
+      li.textContent = `${item.name} : ${item.level}`;
+      langsEl.appendChild(li);
     });
+
+    document.getElementById("hobbiesTitle").textContent = data.hobbies.title;
+    const hobbiesEl = document.getElementById("hobbiesList");
+    hobbiesEl.innerHTML = "";
+    data.hobbies.items.forEach(hobby => {
+      const li = document.createElement("li");
+      li.textContent = hobby;
+      hobbiesEl.appendChild(li);
+    });
+
+    document.getElementById("experienceTitle").textContent = data.experience.title;
+    const expEl = document.getElementById("experienceContent");
+    expEl.innerHTML = "";
+    data.experience.items.forEach(item => {
+      const wrap = document.createElement("article");
+      wrap.className = "exp-item";
+
+      const head = document.createElement("div");
+      head.className = "exp-head";
+
+      const title = document.createElement("h3");
+      title.className = "exp-title";
+      title.textContent = `${item.company} — `;
+      const roleSpan = document.createElement("span");
+      roleSpan.textContent = item.role;
+      title.appendChild(roleSpan);
+
+      const period = document.createElement("span");
+      period.className = "exp-period";
+      period.textContent = item.period;
+
+      head.appendChild(title);
+      head.appendChild(period);
+
+      const ul = document.createElement("ul");
+      ul.className = "exp-bullets";
+      item.description.forEach(line => {
+        const li = document.createElement("li");
+        li.textContent = line;
+        ul.appendChild(li);
+      });
+
+      wrap.appendChild(head);
+      wrap.appendChild(ul);
+      expEl.appendChild(wrap);
+    });
+
+    document.getElementById("demoSectionTitle").textContent = data.ui.demoSectionTitle;
+    document.getElementById("demoBadge").textContent = data.flightDemo.badge;
+    document.getElementById("demoDesc").textContent = data.flightDemo.description;
+    document.getElementById("demoUrlText").href = data.flightDemo.url;
+
+    document.getElementById("educationTitle").textContent = data.education.title;
+    const eduEl = document.getElementById("educationContent");
+    eduEl.innerHTML = "";
+    data.education.items.forEach(item => {
+      const wrap = document.createElement("article");
+      wrap.className = "exp-item";
+
+      const head = document.createElement("div");
+      head.className = "exp-head";
+
+      const title = document.createElement("h3");
+      title.className = "exp-title";
+      title.textContent = `${item.school} — `;
+      const degSpan = document.createElement("span");
+      degSpan.textContent = item.degree;
+      title.appendChild(degSpan);
+
+      const period = document.createElement("span");
+      period.className = "exp-period";
+      period.textContent = item.period;
+
+      head.appendChild(title);
+      head.appendChild(period);
+
+      const ul = document.createElement("ul");
+      ul.className = "exp-bullets";
+      item.details.forEach(d => {
+        const li = document.createElement("li");
+        li.textContent = d;
+        ul.appendChild(li);
+      });
+
+      wrap.appendChild(head);
+      wrap.appendChild(ul);
+      eduEl.appendChild(wrap);
+    });
+
+    document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.remove("active"));
+    const activeBtn = document.getElementById(`lang-${lang}`);
+    if (activeBtn) activeBtn.classList.add("active");
+  }
+
+  function setLanguage(lang) {
+    const normalized = ["fr", "en", "es"].includes(lang) ? lang : "fr";
+    const url = new URL(window.location.href);
+    url.searchParams.set("lang", normalized);
+    window.history.pushState({}, "", url);
+    renderSheet(normalized);
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const params = new URLSearchParams(window.location.search);
+    const rawLang = params.get("lang") || "fr";
+    const initialLang = ["fr", "en", "es"].includes(rawLang) ? rawLang : "fr";
+    renderSheet(initialLang);
+  });
 </script>
 </body>
 </html>

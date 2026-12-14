@@ -1,85 +1,47 @@
 const translations = {
   fr: {
-    backButton: "Retour",
-    printButton: "Imprimer / PDF",
+    meta: {
+      title: "CV Grégoire Baumann — Ingénieur Développeur Fullstack & IA",
+      description:
+        "CV de Grégoire Baumann, Ingénieur Développeur Fullstack et IA diplômé de Polytech Nancy (Next.js, React, TypeScript, Python, PostgreSQL, STM32)."
+    },
+    ui: {
+      navLabel: "CV en ligne",
+      about: "À propos & Démo",
+      experience: "Expérience",
+      skills: "Compétences & Langues",
+      education: "Formation",
+      hobbies: "Passe-temps",
+      onePageBtn: "Version 1 page / PDF",
+      backToInteractive: "CV interactif",
+      printBtn: "Imprimer / PDF",
+      demoLiveCta: "Ouvrir la démo live",
+      demoSectionTitle: "Projet démo CesiumJS"
+    },
     header: {
       name: "Grégoire Baumann",
       title: "Ingénieur Développeur Fullstack et IA",
-      schoolInfo:
-        "Diplômé Polytech Nancy — Ingénieur STI (Systèmes et technologies de l'information)",
-      programInfo:
-        "Spécialité IA2R (Informatique, Automatique, Robotique & Réseaux) · Parcours SIR"
+      degreeShort: "Ingénieur STI · Polytech Nancy (IA2R / SIR)"
     },
     contact: {
       location: "Saint-Maur-des-Fossés (94), France",
-      phoneFr: "(+33) 06 14 47 66 27",
+      phone: "(+33) 06 14 47 66 27",
       email: "gregoirebaumann94@gmail.com",
-      linkedin: "LinkedIn: Grégoire Baumann",
-      drivingLicense: "Permis B",
-      onlineCV: "gwagwa94.github.io/CV",
-      flightDemo: "Projet démo CesiumJS : flight.gregoirebaumann.fr"
-    },
-    nav: {
-      about: "À Propos",
-      experience: "Expérience",
-      education: "Formation",
-      skills: "Compétences",
-      hobbies: "Passe-temps",
-      onePageTitle: "Version one-page :"
+      linkedinLabel: "LinkedIn — Grégoire Baumann",
+      githubLabel: "GitHub — Gwagwa94",
+      drivingLicense: "Permis B"
     },
     about: {
-      title: "À Propos",
-      text: "Ingénieur Développeur Fullstack et IA diplômé de Polytech Nancy (spécialité IA2R, parcours SIR). Je conçois et refond des applications web et mobiles performantes (Next.js, React, React Native, TypeScript), des pipelines de migration et d'acquisition de données (Python, PostgreSQL, Prisma, ETL), des backends Java/Spring Boot, des agents IA ainsi que des systèmes embarqués STM32 en C/C++."
+      title: "À propos",
+      text: "Ingénieur Développeur Fullstack et IA diplômé de Polytech Nancy (spécialité IA2R, parcours SIR). Je conçois et refonds des applications web et mobiles fiables (Next.js, React, React Native, TypeScript), des pipelines ETL et migrations vers PostgreSQL, des backends Python et Java/Spring Boot, des agents IA ainsi que des systèmes embarqués STM32 en C/C++."
     },
-    skills: {
-      title: "Compétences",
-      toeicSubtext: "sur 990",
-      programmingLanguages: {
-        title: "Web, Full-Stack & Langages",
-        items: [
-          "Next.js, React, React Native",
-          "JS / TS",
-          "Python (Flask)",
-          "Java, Spring Boot",
-          "SQL (PostgreSQL, Prisma, ETL)",
-          "C / C++"
-        ]
-      },
-      embeddedSystems: {
-        title: "IA, API & Embarqué",
-        items: [
-          "API REST",
-          "Agents IA",
-          "STM32 (C++ POO)",
-          "Bus CAN"
-        ]
-      },
-      toolsTech: {
-        title: "Outils & Cloud",
-        items: [
-          "Git (GitHub, GitLab)",
-          "Docker",
-          "Google Cloud Platform (GCP)",
-          "Prisma / ETL"
-        ]
-      },
-      conceptsMethods: {
-        title: "Concepts & Méthodes",
-        items: [
-          "Refactorisation, scalabilité & maintenabilité",
-          "Modélisation & optimisation (Python)",
-          "Principes AGILE, SOLID, KISS, DRY",
-          "Permis B"
-        ]
-      },
-      languages: {
-        title: "Langues",
-        items: [
-          "Français - Langue maternelle",
-          "Anglais - TOEIC 900 (B2/C1)",
-          "Espagnol - Pratique professionnelle"
-        ]
-      }
+    flightDemo: {
+      badge: "Projet démo · CesiumJS",
+      title: "flight.gregoirebaumann.fr",
+      url: "https://flight.gregoirebaumann.fr",
+      description:
+        "Projet démo interactif réalisé avec CesiumJS (TypeScript / React) : visualisation 3D géospatiale et suivi de trajectoires de vols directement dans le navigateur.",
+      tags: ["CesiumJS", "TypeScript", "React / Next.js", "3D Géospatial"]
     },
     experience: {
       title: "Expérience",
@@ -87,7 +49,7 @@ const translations = {
         {
           company: "Explique-moi Pythagore, Saint-Maur",
           role: "Ingénieur Fullstack / Data",
-          period: "Novembre 2025 – Décembre 2026",
+          period: "Nov. 2025 – Déc. 2026",
           description: [
             "Refactorisation de l'application pour améliorer les performances, la scalabilité et la maintenabilité (TypeScript, React, React Native).",
             "Migration de CouchDB vers Postgres (ETL, SQL, Prisma).",
@@ -97,7 +59,7 @@ const translations = {
         {
           company: "Indigo, Deauville",
           role: "Agent d'exploitation (saisonnier)",
-          period: "Juillet 2026 – Septembre 2026",
+          period: "Juil. 2026 – Sept. 2026",
           description: [
             "Gestion du parc de stationnement et service aux clients du site.",
             "Accueil, intervention technique de premier niveau et assistance opérationnelle de terrain."
@@ -107,6 +69,7 @@ const translations = {
           company: "MUYU Café",
           role: "Projet personnel / E-commerce",
           period: "2026",
+          url: "https://muyu.cafe",
           description: [
             "Conception et développement d'une plateforme e-commerce par abonnement pour le café de spécialité."
           ]
@@ -114,7 +77,7 @@ const translations = {
         {
           company: "NRG Consulting, Madrid",
           role: "Ingénieur Logiciel (stage)",
-          period: "Mars 2025 – Septembre 2025",
+          period: "Mars 2025 – Sept. 2025",
           description: [
             "Développement d'un logiciel de stockage et traitement d'indicateurs de trading (Python).",
             "Conception d'un outil pour l'acquisition de données, la modélisation et l'optimisation (Python)."
@@ -123,7 +86,7 @@ const translations = {
         {
           company: "RATP, Fontenay-sous-Bois",
           role: "Développeur Fullstack (stage)",
-          period: "Avril 2024 – Août 2024",
+          period: "Avr. 2024 – Août 2024",
           description: [
             "Développement d'une application web interne exploitant des algorithmes d'optimisation Python (React, Flask).",
             "Création d'une interface graphique interactive pour manipuler les données d'entrée/sortie (React)."
@@ -140,7 +103,7 @@ const translations = {
         {
           company: "Polytech Services Nancy, Vandœuvre-lès-Nancy",
           role: "Responsable SI (Junior-Entreprise)",
-          period: "Septembre 2022 – Juin 2023",
+          period: "Sept. 2022 – Juin 2023",
           description: [
             "Gestion et maintien des services numériques de la Junior-Entreprise.",
             "Amélioration des outils numériques (Google Cloud Platform)."
@@ -156,13 +119,76 @@ const translations = {
         }
       ]
     },
+    skills: {
+      title: "Compétences",
+      languagesTitle: "Langues",
+      toeicSubtext: "sur 990",
+      coreStack: [
+        "Next.js",
+        "React",
+        "React Native",
+        "JS / TS",
+        "Python",
+        "Flask",
+        "Java",
+        "Spring Boot",
+        "SQL (PostgreSQL, Prisma)",
+        "C / C++",
+        "API REST",
+        "Agents IA",
+        "CesiumJS"
+      ],
+      groups: [
+        {
+          title: "Web, Mobile & 3D",
+          items: [
+            "Next.js",
+            "React",
+            "React Native",
+            "TypeScript / JavaScript",
+            "CesiumJS"
+          ]
+        },
+        {
+          title: "Backend, Data & IA",
+          items: [
+            "Python (Flask)",
+            "Java / Spring Boot",
+            "SQL (PostgreSQL, Prisma, ETL)",
+            "API REST",
+            "Agents IA"
+          ]
+        },
+        {
+          title: "Embarqué, Outils & Méthodes",
+          items: [
+            "C / C++ (POO)",
+            "STM32",
+            "Bus CAN",
+            "Git",
+            "Docker",
+            "Google Cloud Platform (GCP)",
+            "SOLID / KISS / DRY"
+          ]
+        }
+      ],
+      languages: [
+        { name: "Français", level: "Langue maternelle" },
+        {
+          name: "Anglais",
+          level: "Courant professionnel · TOEIC 900 (B2/C1)",
+          toeic: 900
+        },
+        { name: "Espagnol", level: "Pratique professionnelle" }
+      ]
+    },
     education: {
       title: "Formation",
       items: [
         {
           school: "Polytech Nancy, Vandœuvre-lès-Nancy",
           degree: "Ingénieur STI (Systèmes et technologies de l'information)",
-          period: "Septembre 2022 – Septembre 2025",
+          period: "Sept. 2022 – Sept. 2025",
           details: [
             "Spécialité IA2R (Informatique, Automatique, Robotique & Réseaux)",
             "Parcours SIR (Systèmes d'Information et Réseaux)"
@@ -182,86 +208,48 @@ const translations = {
     }
   },
   en: {
-    backButton: "Back",
-    printButton: "Print / PDF",
+    meta: {
+      title: "Resume Grégoire Baumann — Full-Stack & AI Software Engineer",
+      description:
+        "Resume of Grégoire Baumann, Full-Stack & AI Software Engineer (Polytech Nancy). Next.js, React, TypeScript, Python, PostgreSQL, STM32."
+    },
+    ui: {
+      navLabel: "Online CV",
+      about: "About & Demo",
+      experience: "Experience",
+      skills: "Skills & Languages",
+      education: "Education",
+      hobbies: "Interests",
+      onePageBtn: "1-Page / PDF View",
+      backToInteractive: "Interactive CV",
+      printBtn: "Print / PDF",
+      demoLiveCta: "Open live demo",
+      demoSectionTitle: "CesiumJS Demo Project"
+    },
     header: {
       name: "Grégoire Baumann",
       title: "Full-Stack & AI Software Engineer",
-      schoolInfo:
-        "Polytech Nancy Graduate — Master of Engineering in Computer Science (STI)",
-      programInfo:
-        "Major IA2R (Computer Science, Automation, Robotics & Networks) · SIR Track"
+      degreeShort: "M.Eng. Computer Science · Polytech Nancy (IA2R / SIR)"
     },
     contact: {
-      location: "Saint-Maur-des-Fossés (94), France",
-      phoneFr: "(+33) 06 14 47 66 27",
+      location: "Saint-Maur-des-Fossés (Paris area), France",
+      phone: "(+33) 06 14 47 66 27",
       email: "gregoirebaumann94@gmail.com",
-      linkedin: "LinkedIn: Grégoire Baumann",
-      drivingLicense: "Driver's License (Category B)",
-      onlineCV: "gwagwa94.github.io/CV",
-      flightDemo: "CesiumJS demo project: flight.gregoirebaumann.fr"
-    },
-    nav: {
-      about: "About",
-      experience: "Experience",
-      education: "Education",
-      skills: "Skills",
-      hobbies: "Hobbies",
-      onePageTitle: "One-page version:"
+      linkedinLabel: "LinkedIn — Grégoire Baumann",
+      githubLabel: "GitHub — Gwagwa94",
+      drivingLicense: "Driver's license (B)"
     },
     about: {
       title: "About",
-      text: "Full-Stack & AI Software Engineer graduated from Polytech Nancy (IA2R major, SIR track). I design and refactor scalable web and mobile applications (Next.js, React, React Native, TypeScript), data migration and ingestion pipelines (Python, PostgreSQL, Prisma, ETL), Java/Spring Boot backends, AI agents, and C/C++ STM32 embedded systems."
+      text: "Full-Stack & AI Software Engineer graduated from Polytech Nancy (IA2R major, SIR track). I design and refactor reliable web and mobile applications (Next.js, React, React Native, TypeScript), automated ETL pipelines and PostgreSQL migrations, Python and Java/Spring Boot backends, AI agents, and C/C++ STM32 embedded systems."
     },
-    skills: {
-      title: "Skills",
-      toeicSubtext: "out of 990",
-      programmingLanguages: {
-        title: "Web, Full-Stack & Languages",
-        items: [
-          "Next.js, React, React Native",
-          "JS / TS",
-          "Python (Flask)",
-          "Java, Spring Boot",
-          "SQL (PostgreSQL, Prisma, ETL)",
-          "C / C++"
-        ]
-      },
-      embeddedSystems: {
-        title: "AI, APIs & Embedded",
-        items: [
-          "REST APIs",
-          "AI Agents",
-          "STM32 (C++ OOP)",
-          "CAN Bus"
-        ]
-      },
-      toolsTech: {
-        title: "Tools & Cloud",
-        items: [
-          "Git (GitHub, GitLab)",
-          "Docker",
-          "Google Cloud Platform (GCP)",
-          "Prisma / ETL"
-        ]
-      },
-      conceptsMethods: {
-        title: "Concepts & Methods",
-        items: [
-          "Refactoring, scalability & maintainability",
-          "Data modeling & optimization (Python)",
-          "AGILE, SOLID, KISS, DRY principles",
-          "Driver's License (Category B)"
-        ]
-      },
-      languages: {
-        title: "Languages",
-        items: [
-          "French - Native",
-          "English - TOEIC 900 (B2/C1)",
-          "Spanish - Professional proficiency"
-        ]
-      }
+    flightDemo: {
+      badge: "Demo project · CesiumJS",
+      title: "flight.gregoirebaumann.fr",
+      url: "https://flight.gregoirebaumann.fr",
+      description:
+        "Interactive demo project built with CesiumJS (TypeScript / React): 3D geospatial visualization and real-time flight trajectory tracking directly in the browser.",
+      tags: ["CesiumJS", "TypeScript", "React / Next.js", "3D Geospatial"]
     },
     experience: {
       title: "Experience",
@@ -269,17 +257,17 @@ const translations = {
         {
           company: "Explique-moi Pythagore, Saint-Maur",
           role: "Full-Stack / Data Engineer",
-          period: "November 2025 – December 2026",
+          period: "Nov. 2025 – Dec. 2026",
           description: [
             "Refactored the application to improve performance, scalability, and maintainability (TypeScript, React, React Native).",
-            "Migrated database from CouchDB to Postgres (ETL, SQL, Prisma).",
-            "Built new features to enrich the user experience."
+            "Migrated the database from CouchDB to Postgres (ETL, SQL, Prisma).",
+            "Built new product features to enrich the user experience."
           ]
         },
         {
           company: "Indigo, Deauville",
           role: "Operations Agent (Seasonal)",
-          period: "July 2026 – September 2026",
+          period: "July 2026 – Sept. 2026",
           description: [
             "Managed parking facilities and on-site customer service.",
             "Visitor reception, first-level technical interventions, and operational field assistance."
@@ -289,6 +277,7 @@ const translations = {
           company: "MUYU Café",
           role: "Personal Project / E-commerce",
           period: "2026",
+          url: "https://muyu.cafe",
           description: [
             "Designed and built a subscription-based e-commerce platform for specialty coffee."
           ]
@@ -296,19 +285,19 @@ const translations = {
         {
           company: "NRG Consulting, Madrid",
           role: "Software Engineer (Internship)",
-          period: "March 2025 – September 2025",
+          period: "Mar. 2025 – Sept. 2025",
           description: [
             "Developed software for storing and processing energy trading indicators (Python).",
-            "Designed a tool for data acquisition, modeling, and optimization (Python)."
+            "Designed a tool for data acquisition, mathematical modeling, and optimization (Python)."
           ]
         },
         {
           company: "RATP, Fontenay-sous-Bois",
           role: "Full-Stack Developer (Internship)",
-          period: "April 2024 – August 2024",
+          period: "Apr. 2024 – Aug. 2024",
           description: [
             "Developed an internal web application leveraging Python optimization algorithms (React, Flask).",
-            "Created an interactive graphical interface to manipulate input/output data (React)."
+            "Built an interactive graphical interface to manipulate input/output data directly (React)."
           ]
         },
         {
@@ -322,20 +311,83 @@ const translations = {
         {
           company: "Polytech Services Nancy, Vandœuvre-lès-Nancy",
           role: "Head of IT Systems (Junior Enterprise)",
-          period: "September 2022 – June 2023",
+          period: "Sept. 2022 – June 2023",
           description: [
             "Managed and maintained digital services for the Junior Enterprise.",
-            "Improved internal digital tools (Google Cloud Platform)."
+            "Improved internal digital tooling (Google Cloud Platform)."
           ]
         },
         {
           company: "Explique-moi Pythagore, Saint-Maur",
           role: "Frontend Developer (Internship)",
-          period: "June 2021 – August 2021",
+          period: "June 2021 – Aug. 2021",
           description: [
             "Developed web and mobile tutoring applications (React, React Native)."
           ]
         }
+      ]
+    },
+    skills: {
+      title: "Skills",
+      languagesTitle: "Languages",
+      toeicSubtext: "out of 990",
+      coreStack: [
+        "Next.js",
+        "React",
+        "React Native",
+        "JS / TS",
+        "Python",
+        "Flask",
+        "Java",
+        "Spring Boot",
+        "SQL (PostgreSQL, Prisma)",
+        "C / C++",
+        "REST APIs",
+        "AI Agents",
+        "CesiumJS"
+      ],
+      groups: [
+        {
+          title: "Web, Mobile & 3D",
+          items: [
+            "Next.js",
+            "React",
+            "React Native",
+            "TypeScript / JavaScript",
+            "CesiumJS"
+          ]
+        },
+        {
+          title: "Backend, Data & AI",
+          items: [
+            "Python (Flask)",
+            "Java / Spring Boot",
+            "SQL (PostgreSQL, Prisma, ETL)",
+            "REST APIs",
+            "AI Agents"
+          ]
+        },
+        {
+          title: "Embedded, Tools & Methods",
+          items: [
+            "C / C++ (OOP)",
+            "STM32",
+            "CAN Bus",
+            "Git",
+            "Docker",
+            "Google Cloud Platform (GCP)",
+            "SOLID / KISS / DRY"
+          ]
+        }
+      ],
+      languages: [
+        { name: "French", level: "Native" },
+        {
+          name: "English",
+          level: "Professional fluency · TOEIC 900 (B2/C1)",
+          toeic: 900
+        },
+        { name: "Spanish", level: "Professional proficiency" }
       ]
     },
     education: {
@@ -345,7 +397,7 @@ const translations = {
           school: "Polytech Nancy, Vandœuvre-lès-Nancy",
           degree:
             "Engineering Degree in Information Systems & Technology (STI)",
-          period: "September 2022 – September 2025",
+          period: "Sept. 2022 – Sept. 2025",
           details: [
             "Specialization IA2R (Computer Science, Automation, Robotics & Networks)",
             "SIR Track (Information Systems & Networks)"
@@ -354,7 +406,7 @@ const translations = {
       ]
     },
     hobbies: {
-      title: "Hobbies & Interests",
+      title: "Interests",
       items: [
         "Passionate about music and sports (fencing, karate, sailing).",
         "I play chess and video games, with strong interests in technology, biology, and personal development.",
@@ -365,86 +417,48 @@ const translations = {
     }
   },
   es: {
-    backButton: "Volver",
-    printButton: "Imprimir / PDF",
+    meta: {
+      title: "CV Grégoire Baumann — Ingeniero Desarrollador Fullstack e IA",
+      description:
+        "CV de Grégoire Baumann, Ingeniero Desarrollador Fullstack e IA graduado en Polytech Nancy (Next.js, React, TypeScript, Python, PostgreSQL, STM32)."
+    },
+    ui: {
+      navLabel: "CV en línea",
+      about: "Acerca de y Demo",
+      experience: "Experiencia",
+      skills: "Competencias e Idiomas",
+      education: "Formación",
+      hobbies: "Pasatiempos",
+      onePageBtn: "Versión 1 página / PDF",
+      backToInteractive: "CV interactivo",
+      printBtn: "Imprimir / PDF",
+      demoLiveCta: "Abrir demo en vivo",
+      demoSectionTitle: "Proyecto demo CesiumJS"
+    },
     header: {
       name: "Grégoire Baumann",
       title: "Ingeniero Desarrollador Fullstack e IA",
-      schoolInfo:
-        "Graduado en Polytech Nancy — Ingeniero STI (Sistemas y Tecnologías de la Información)",
-      programInfo:
-        "Especialidad IA2R (Informática, Automática, Robótica y Redes) · Itinerario SIR"
+      degreeShort: "Ingeniero STI · Polytech Nancy (IA2R / SIR)"
     },
     contact: {
-      location: "Saint-Maur-des-Fossés (94), Francia",
-      phoneFr: "(+33) 06 14 47 66 27",
+      location: "Saint-Maur-des-Fossés (París), Francia",
+      phone: "(+33) 06 14 47 66 27",
       email: "gregoirebaumann94@gmail.com",
-      linkedin: "LinkedIn: Grégoire Baumann",
-      drivingLicense: "Permiso de conducir B",
-      onlineCV: "gwagwa94.github.io/CV",
-      flightDemo: "Proyecto demo CesiumJS: flight.gregoirebaumann.fr"
-    },
-    nav: {
-      about: "Acerca de",
-      experience: "Experiencia",
-      education: "Formación",
-      skills: "Competencias",
-      hobbies: "Pasatiempos",
-      onePageTitle: "Versión one-page:"
+      linkedinLabel: "LinkedIn — Grégoire Baumann",
+      githubLabel: "GitHub — Gwagwa94",
+      drivingLicense: "Permiso de conducir B"
     },
     about: {
       title: "Acerca de",
-      text: "Ingeniero Desarrollador Fullstack e IA graduado en Polytech Nancy (especialidad IA2R, itinerario SIR). Diseño y refactorizo aplicaciones web y móviles de alto rendimiento (Next.js, React, React Native, TypeScript), pipelines de migración y adquisición de datos (Python, PostgreSQL, Prisma, ETL), backends Java/Spring Boot, agentes de IA y sistemas embebidos STM32 en C/C++."
+      text: "Ingeniero Desarrollador Fullstack e IA graduado en Polytech Nancy (especialidad IA2R, itinerario SIR). Diseño y refactorizo aplicaciones web y móviles fiables (Next.js, React, React Native, TypeScript), pipelines ETL y migraciones a PostgreSQL, backends en Python y Java/Spring Boot, agentes de IA y sistemas embebidos STM32 en C/C++."
     },
-    skills: {
-      title: "Competencias",
-      toeicSubtext: "sobre 990",
-      programmingLanguages: {
-        title: "Web, Full-Stack y Lenguajes",
-        items: [
-          "Next.js, React, React Native",
-          "JS / TS",
-          "Python (Flask)",
-          "Java, Spring Boot",
-          "SQL (PostgreSQL, Prisma, ETL)",
-          "C / C++"
-        ]
-      },
-      embeddedSystems: {
-        title: "IA, APIs y Embebidos",
-        items: [
-          "API REST",
-          "Agentes IA",
-          "STM32 (C++ POO)",
-          "Bus CAN"
-        ]
-      },
-      toolsTech: {
-        title: "Herramientas y Cloud",
-        items: [
-          "Git (GitHub, GitLab)",
-          "Docker",
-          "Google Cloud Platform (GCP)",
-          "Prisma / ETL"
-        ]
-      },
-      conceptsMethods: {
-        title: "Conceptos y Metodologías",
-        items: [
-          "Refactorización, escalabilidad y mantenibilidad",
-          "Modelado y optimización (Python)",
-          "Principios AGILE, SOLID, KISS, DRY",
-          "Permiso de conducir B"
-        ]
-      },
-      languages: {
-        title: "Idiomas",
-        items: [
-          "Francés - Lengua materna",
-          "Inglés - TOEIC 900 (B2/C1)",
-          "Español - Práctica profesional"
-        ]
-      }
+    flightDemo: {
+      badge: "Proyecto demo · CesiumJS",
+      title: "flight.gregoirebaumann.fr",
+      url: "https://flight.gregoirebaumann.fr",
+      description:
+        "Proyecto demo interactivo desarrollado con CesiumJS (TypeScript / React): visualización 3D geoespacial y seguimiento de trayectorias de vuelo directamente en el navegador.",
+      tags: ["CesiumJS", "TypeScript", "React / Next.js", "3D Geoespacial"]
     },
     experience: {
       title: "Experiencia",
@@ -452,7 +466,7 @@ const translations = {
         {
           company: "Explique-moi Pythagore, Saint-Maur",
           role: "Ingeniero Fullstack / Datos",
-          period: "Noviembre 2025 – Diciembre 2026",
+          period: "Nov. 2025 – Dic. 2026",
           description: [
             "Refactorización de la aplicación para mejorar el rendimiento, la escalabilidad y la mantenibilidad (TypeScript, React, React Native).",
             "Migración de CouchDB a Postgres (ETL, SQL, Prisma).",
@@ -462,7 +476,7 @@ const translations = {
         {
           company: "Indigo, Deauville",
           role: "Agente de explotación (temporal)",
-          period: "Julio 2026 – Septiembre 2026",
+          period: "Jul. 2026 – Sept. 2026",
           description: [
             "Gestión del aparcamiento y atención al cliente en las instalaciones.",
             "Recepción, intervención técnica de primer nivel y asistencia operativa en terreno."
@@ -472,6 +486,7 @@ const translations = {
           company: "MUYU Café",
           role: "Proyecto personal / E-commerce",
           period: "2026",
+          url: "https://muyu.cafe",
           description: [
             "Diseño y desarrollo de una plataforma e-commerce por suscripción para café de especialidad."
           ]
@@ -479,7 +494,7 @@ const translations = {
         {
           company: "NRG Consulting, Madrid",
           role: "Ingeniero de Software (prácticas)",
-          period: "Marzo 2025 – Septiembre 2025",
+          period: "Mar. 2025 – Sept. 2025",
           description: [
             "Desarrollo de software para almacenamiento y tratamiento de indicadores de trading (Python).",
             "Diseño de una herramienta para la adquisición de datos, modelado y optimización (Python)."
@@ -488,7 +503,7 @@ const translations = {
         {
           company: "RATP, Fontenay-sous-Bois",
           role: "Desarrollador Fullstack (prácticas)",
-          period: "Abril 2024 – Agosto 2024",
+          period: "Abr. 2024 – Ago. 2024",
           description: [
             "Desarrollo de una aplicación web interna con algoritmos de optimización en Python (React, Flask).",
             "Creación de una interfaz gráfica interactiva para manipular datos de entrada/salida (React)."
@@ -505,7 +520,7 @@ const translations = {
         {
           company: "Polytech Services Nancy, Vandœuvre-lès-Nancy",
           role: "Responsable de Sistemas (Junior-Empresa)",
-          period: "Septiembre 2022 – Junio 2023",
+          period: "Sept. 2022 – Jun. 2023",
           description: [
             "Gestión y mantenimiento de los servicios digitales de la Junior-Empresa.",
             "Mejora de herramientas digitales (Google Cloud Platform)."
@@ -514,11 +529,74 @@ const translations = {
         {
           company: "Explique-moi Pythagore, Saint-Maur",
           role: "Desarrollador Frontend (prácticas)",
-          period: "Junio 2021 – Agosto 2021",
+          period: "Jun. 2021 – Ago. 2021",
           description: [
             "Desarrollo de aplicaciones web y móviles de clases particulares (React, React Native)."
           ]
         }
+      ]
+    },
+    skills: {
+      title: "Competencias",
+      languagesTitle: "Idiomas",
+      toeicSubtext: "sobre 990",
+      coreStack: [
+        "Next.js",
+        "React",
+        "React Native",
+        "JS / TS",
+        "Python",
+        "Flask",
+        "Java",
+        "Spring Boot",
+        "SQL (PostgreSQL, Prisma)",
+        "C / C++",
+        "API REST",
+        "Agentes IA",
+        "CesiumJS"
+      ],
+      groups: [
+        {
+          title: "Web, Móvil y 3D",
+          items: [
+            "Next.js",
+            "React",
+            "React Native",
+            "TypeScript / JavaScript",
+            "CesiumJS"
+          ]
+        },
+        {
+          title: "Backend, Datos e IA",
+          items: [
+            "Python (Flask)",
+            "Java / Spring Boot",
+            "SQL (PostgreSQL, Prisma, ETL)",
+            "API REST",
+            "Agentes IA"
+          ]
+        },
+        {
+          title: "Embebidos, Herramientas y Métodos",
+          items: [
+            "C / C++ (POO)",
+            "STM32",
+            "Bus CAN",
+            "Git",
+            "Docker",
+            "Google Cloud Platform (GCP)",
+            "SOLID / KISS / DRY"
+          ]
+        }
+      ],
+      languages: [
+        { name: "Francés", level: "Lengua materna" },
+        {
+          name: "Inglés",
+          level: "Fluidez profesional · TOEIC 900 (B2/C1)",
+          toeic: 900
+        },
+        { name: "Español", level: "Práctica profesional" }
       ]
     },
     education: {
@@ -528,7 +606,7 @@ const translations = {
           school: "Polytech Nancy, Vandœuvre-lès-Nancy",
           degree:
             "Ingeniero STI (Sistemas y Tecnologías de la Información)",
-          period: "Septiembre 2022 – Septiembre 2025",
+          period: "Sept. 2022 – Sept. 2025",
           details: [
             "Especialidad IA2R (Informática, Automática, Robótica y Redes)",
             "Itinerario SIR (Sistemas de Información y Redes)"
