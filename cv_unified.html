@@ -1011,9 +1011,11 @@
 
     const tdLang = document.createElement("td");
     tdLang.setAttribute("data-label", data.skills.languagesTitle);
-    tdLang.textContent = data.skills.languages
-      .map(l => `${l.name} (${l.level})`)
-      .join(" · ");
+    data.skills.languages.forEach(l => {
+      const line = document.createElement("div");
+      line.textContent = `${l.name} (${l.level})`;
+      tdLang.appendChild(line);
+    });
     cRow.appendChild(tdLang);
 
     document.getElementById("cExperienceTitle").textContent = data.experience.title;
